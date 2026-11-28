@@ -1,0 +1,4 @@
+13:27 START primes_m2_3_5 n0=581 host=vm
+13:49 primes_m2_3_5 n=581 s SATISFIABLE 1328s
+14:38 STATUS primes_m2_3_5 n=582 still running (kissat ~49 min CPU, no answer); project hard stop 14:50
+14:49 STOPPED 14:50 hard stop, no answer (n=582 unsolved)

@@ -1,0 +1,13 @@
+q	n	k	d	generator	previous_lower_bound	upper_bound	construction
+5	33	8	19	q5_33_8_19_w2.txt	18	21	Construction X on quasi-twisted [32,8,18]
+5	43	9	25	q5_43_9_25_r2w3.txt	24	28	two-step Construction X (aug2v) on QT [40,7,25]
+5	46	9	27	q5_46_9_27_w3.txt	26	30	Construction X, block-constant augmentation of QT [45,8,27]
+5	80	9	52	q5_80_9_52_w3.txt	51	57	Construction X, augmentation of QC [78,8,52] by all-ones
+5	91	11	56	q5_91_11_56_r2w2.txt	55	64	Construction X (augx) on QT [90,10,56]
+7	33	12	16	q7_33_12_16_r3w1.txt	15	19	Construction X (augx) on QT [32,11,16]
+7	66	9	44	q7_66_9_44_r2b.txt	43	49	Construction X (augx) on QT [64,8,44]
+7	77	9	53	q7_77_9_53_r2d.txt	52	59	Construction X (augx) on QT [75,8,53]
+8	110	8	83	q8_110_8_83_r2w1.txt	82	90	two-step Construction X (aug2v) on QT [105,6,83]
+8	109	8	82	q8_109_8_82_punctured.txt	81	89	puncture [110,8,83]_8 (last coordinate)
+8	108	8	81	q8_108_8_81_punctured.txt	80	88	puncture [110,8,83]_8 twice
+8	107	8	80	q8_107_8_80_punctured.txt	79	88	puncture [110,8,83]_8 three times

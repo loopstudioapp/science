@@ -1,0 +1,13 @@
+n=2 (from 1 parents on 1 vertices) A085658 PSD labeled   = 2 A038379 PSD sum 2^e   = 3 A085657 PD labeled    = 2 A085656 PD sum 2^e    = 3 
+n=3 (from 2 parents on 2 vertices) A085658 PSD labeled   = 8 A038379 PSD sum 2^e   = 27 A085657 PD labeled    = 7 A085656 PD sum 2^e    = 19 
+n=4 (from 4 parents on 3 vertices) A085658 PSD labeled   = 45 A038379 PSD sum 2^e   = 281 A085657 PD labeled    = 38 A085656 PD sum 2^e    = 201 
+n=5 (from 8 parents on 4 vertices) A085658 PSD labeled   = 338 A038379 PSD sum 2^e   = 3945 A085657 PD labeled    = 286 A085656 PD sum 2^e    = 3001 
+n=6 (from 14 parents on 5 vertices) A085658 PSD labeled   = 3178 A038379 PSD sum 2^e   = 70635 A085657 PD labeled    = 2686 A085656 PD sum 2^e    = 55291 
+n=7 (from 26 parents on 6 vertices) A085658 PSD labeled   = 34346 A038379 PSD sum 2^e   = 1437555 A085657 PD labeled    = 28512 A085656 PD sum 2^e    = 1115003 
+n=8 (from 44 parents on 7 vertices) A085658 PSD labeled   = 396659 A038379 PSD sum 2^e   = 30357425 A085657 PD labeled    = 312572 A085656 PD sum 2^e    = 21837649 
+n=9 (from 76 parents on 8 vertices) A085658 PSD labeled   = 4694705 A038379 PSD sum 2^e   = 628337745 A085657 PD labeled    = 3337588 A085656 PD sum 2^e    = 373215601 
+n=10 (from 125 parents on 9 vertices) A085658 PSD labeled   = 58282004 A038379 PSD sum 2^e   = 13360014675 A085657 PD labeled    = 40963216 A085656 PD sum 2^e    = 8282131891 
+n=11 (from 207 parents on 10 vertices) A085658 PSD labeled   = 828283594 A038379 PSD sum 2^e   = 352837190475 A085657 PD labeled    = 573844316 A085656 PD sum 2^e    = 215854505571 
+n=12 (from 334 parents on 11 vertices) A085658 PSD labeled   = 13159699603 A038379 PSD sum 2^e   = 10477932551625 A085657 PD labeled    = 8949110512 A085656 PD sum 2^e    = 6302376094873 
+n=13 (from 541 parents on 12 vertices) A085658 PSD labeled   = 227696455812 A038379 PSD sum 2^e   = 336464967063225 A085657 PD labeled    = 151590369152 A085656 PD sum 2^e    = 199697489294889 
+n=14 (from 853 parents on 13 vertices) A085658 PSD labeled   = 4225419353500 A038379 PSD sum 2^e   = 11599203327586875 A085657 PD labeled    = 2730279016648 A085656 PD sum 2^e    = 6689344914997291 

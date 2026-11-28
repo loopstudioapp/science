@@ -1,0 +1,8 @@
+{"lower_ok": true, "solve_s": 8.6, "unsat": true, "drat_s": 8.8, "drat": true, "tag": "primes_m22_4_N84"}
+{"lower_ok": true, "solve_s": 6.4, "unsat": true, "drat_s": 6.8, "drat": true, "tag": "primes_m23_4_N88"}
+{"lower_ok": true, "solve_s": 15.1, "unsat": true, "drat_s": 17.5, "drat": true, "tag": "primes_m24_4_N90"}
+{"lower_ok": true, "solve_s": 41.6, "unsat": true, "drat_s": 53.9, "drat": true, "tag": "primes_m25_4_N92"}
+{"lower_ok": true, "solve_s": 38.0, "unsat": true, "drat_s": 50.6, "drat": true, "tag": "primes_m26_4_N96"}
+{"lower_ok": true, "solve_s": 104.0, "unsat": true, "drat_s": 159.6, "drat": true, "tag": "primes_m27_4_N100"}
+{"lower_ok": true, "solve_s": 172.5, "unsat": true, "drat_s": 255.7, "drat": true, "tag": "primes_m28_4_N103"}
+{"lower_ok": true, "solve_s": 225.9, "unsat": true, "drat_s": 346.2, "drat": true, "tag": "primes_m29_4_N105"}

@@ -1,0 +1,4 @@
+n=10 first-row weight 1: frames=348364800 (x C(n,w)=10)
+n=10 first-row weight 5: frames=348364800 (x C(n,w)=252)
+n=10 first-row weight 9: frames=348364800 (x C(n,w)=10)
+n=10 |G_n|=94755225600  chi-nontrivial=0

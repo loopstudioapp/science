@@ -1,0 +1,8 @@
+primes_m8_3_3 n=61 s SATISFIABLE 1s
+primes_m5_3_4 n=141 s SATISFIABLE 1s
+primes_m7_3_3 n=59 s SATISFIABLE 2s
+primes_m7_3_3 n=60 s UNSATISFIABLE 9s
+primes_m2_3_3_3 n=153 s SATISFIABLE 52s
+primes_m8_3_3 n=62 s UNSATISFIABLE 57s
+primes_m9_3_3 n=66 s SATISFIABLE 4s
+kissat m9 n67 s UNSATISFIABLE 119s

@@ -1,0 +1,14 @@
+n	d	w	size	file	previous_lower_bound	construction
+38	6	5	735	cwd6_Andw_38_6_5_735.txt	714	lengthen an A(37,6,5) code by one coordinate, then local search
+44	6	6	6105	cwd6_Andw_44_6_6_6105.txt	6020	lengthen an A(43,6,6) group code, then local search
+32	8	7	517	cwlnsb_Andw_32_8_7_517.txt	515	lengthen A(31,8,7), greedy fill, local search
+24	10	10	78	covmix_Andw_24_10_10_78.txt	72	orbits of a cyclic group Z18 (cycle type [18,6]), max-weight independent set of orbits
+32	12	13	438	cwloc_Andw_32_12_13_438.txt	434	coset of BCH [32,11,12], exhaustive fill, repair
+32	12	15	639	cwloc_Andw_32_12_15_639.txt	629	coset of BCH [32,11,12], exhaustive fill, clique search
+25	4	8	47295	cwd4_Andw_A25_4_8.txt	47285	Brouwer-Shearer-Sloane-Smith partition product with a better J(13,6) packing
+29	4	7	57978	cwd4_Andw_A29_4_7.txt	57943	BSSS partition product with a better J(15,5) partial colouring
+29	4	11	1266174	cwd4_Andw_A29_4_11.txt.gz	1266121	BSSS partition product with a better J(15,9) term
+25	4	9	89760	cwd4_Andw_A25_4_9.txt.gz	89748	BSSS partition product with a better J(13,6) K=11 packing
+26	4	9	129786	cwd4_Andw_A26_4_9.txt.gz	129734	BSSS partition product with an improved ingredient
+26	4	10	222931	cwd4_Andw_A26_4_10.txt.gz	222827	BSSS partition product with an improved ingredient
+30	4	13	4326517	cwd4_Andw_A30_4_13.txt.gz	4326477	Race's 14+16 product with a re-optimised J(16,8) term

@@ -1,0 +1,3 @@
+13:27 START primes_m11_3_3 n0=72 host=vm
+13:27 primes_m11_3_3 n=72 s SATISFIABLE 4s
+14:00 primes_m11_3_3 n=73 s UNSATISFIABLE 2025s

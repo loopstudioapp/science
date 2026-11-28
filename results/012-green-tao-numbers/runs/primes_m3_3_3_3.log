@@ -1,0 +1,5 @@
+13:27 START primes_m3_3_3_3 n0=155 host=vm
+13:28 primes_m3_3_3_3 n=155 s SATISFIABLE 74s
+13:32 primes_m3_3_3_3 n=156 s SATISFIABLE 267s
+14:25 primes_m3_3_3_3 n=157 s SATISFIABLE 3142s
+14:50 STOPPED (hard stop 14:50, helper D): n=158 unfinished

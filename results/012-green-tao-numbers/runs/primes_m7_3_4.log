@@ -1,0 +1,6 @@
+13:27 START primes_m7_3_4 n0=155 host=vm
+13:34 primes_m7_3_4 n=155 s SATISFIABLE 420s
+13:39 primes_m7_3_4 n=156 s SATISFIABLE 302s
+13:46 primes_m7_3_4 n=157 s SATISFIABLE 452s
+13:50 primes_m7_3_4 n=158 s SATISFIABLE 244s
+13:51 primes_m7_3_4 n=159 s SATISFIABLE 42s

@@ -1,0 +1,3 @@
+13:26 START primes_m2_3_3_3 n0=153 host=vm
+13:31 primes_m2_3_3_3 n=153 s SATISFIABLE 343s
+13:38 START primes_m2_3_3_3 n0=154 host=vm

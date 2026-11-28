@@ -1,0 +1,12 @@
+n=1 |G_n|=1  chi-nontrivial=0
+n=2 |G_n|=2  chi-nontrivial=0
+n=3 |G_n|=6  chi-nontrivial=0
+n=4 |G_n|=24  chi-nontrivial=0
+n=5 |G_n|=120  chi-nontrivial=0
+n=6 |G_n|=1440  chi-nontrivial=0
+n=7 |G_n|=40320  chi-nontrivial=0
+n=8 |G_n|=2580480  chi-nontrivial=0
+n=9 first-row weight 1: frames=2580480 (x C(n,w)=9) chi=1 count=0
+n=9 first-row weight 5: frames=2580480 (x C(n,w)=126) chi=1 count=0
+n=9 first-row weight 9: frames=0 (x C(n,w)=1) chi=1 count=0
+n=9 |G_n|=348364800  chi-nontrivial=0

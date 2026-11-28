@@ -1,0 +1,30 @@
+14:03 START k=5 jumps=58
+m=1 N=31 {"tag": "transv_k5_m1_N31", "lower_ok": true, "solve_s": 0.0, "unsat": true, "drat_s": 0.1, "drat": true, "pass": true}
+m=2 N=32 {"tag": "transv_k5_m2_N32", "lower_ok": true, "solve_s": 0.0, "unsat": true, "drat_s": 0.1, "drat": true, "pass": true}
+m=0 N=10 {"tag": "transv_k5_m0_N10", "lower_ok": true, "solve_s": 0.0, "unsat": true, "drat_s": 0.0, "drat": true, "pass": true}
+m=3 N=49 {"tag": "transv_k5_m3_N49", "lower_ok": true, "solve_s": 0.0, "unsat": true, "drat_s": 0.1, "drat": true, "pass": true}
+m=5 N=61 {"tag": "transv_k5_m5_N61", "lower_ok": true, "solve_s": 0.0, "unsat": true, "drat_s": 0.1, "drat": true, "pass": true}
+m=4 N=58 {"tag": "transv_k5_m4_N58", "lower_ok": true, "solve_s": 0.0, "unsat": true, "drat_s": 0.1, "drat": true, "pass": true}
+m=6 N=62 {"tag": "transv_k5_m6_N62", "lower_ok": true, "solve_s": 0.0, "unsat": true, "drat_s": 0.1, "drat": true, "pass": true}
+m=7 N=78 {"tag": "transv_k5_m7_N78", "lower_ok": true, "solve_s": 0.0, "unsat": true, "drat_s": 0.1, "drat": true, "pass": true}
+m=8 N=87 {"tag": "transv_k5_m8_N87", "lower_ok": true, "solve_s": 0.1, "unsat": true, "drat_s": 0.1, "drat": true, "pass": true}
+m=9 N=98 {"tag": "transv_k5_m9_N98", "lower_ok": true, "solve_s": 0.1, "unsat": true, "drat_s": 0.1, "drat": true, "pass": true}
+m=10 N=107 {"tag": "transv_k5_m10_N107", "lower_ok": true, "solve_s": 0.0, "unsat": true, "drat_s": 0.1, "drat": true, "pass": true}
+m=11 N=112 {"tag": "transv_k5_m11_N112", "lower_ok": true, "solve_s": 0.1, "unsat": true, "drat_s": 0.2, "drat": true, "pass": true}
+m=13 N=123 {"tag": "transv_k5_m13_N123", "lower_ok": true, "solve_s": 0.3, "unsat": true, "drat_s": 0.3, "drat": true, "pass": true}
+m=12 N=121 {"tag": "transv_k5_m12_N121", "lower_ok": true, "solve_s": 0.4, "unsat": true, "drat_s": 0.3, "drat": true, "pass": true}
+m=14 N=142 {"tag": "transv_k5_m14_N142", "lower_ok": true, "solve_s": 0.6, "unsat": true, "drat_s": 0.7, "drat": true, "pass": true}
+m=15 N=143 {"tag": "transv_k5_m15_N143", "lower_ok": true, "solve_s": 1.1, "unsat": true, "drat_s": 1.4, "drat": true, "pass": true}
+m=16 N=149 {"tag": "transv_k5_m16_N149", "lower_ok": true, "solve_s": 1.3, "unsat": true, "drat_s": 1.3, "drat": true, "pass": true}
+m=17 N=150 {"tag": "transv_k5_m17_N150", "lower_ok": true, "solve_s": 1.8, "unsat": true, "drat_s": 2.2, "drat": true, "pass": true}
+m=18 N=154 {"tag": "transv_k5_m18_N154", "lower_ok": true, "solve_s": 2.1, "unsat": true, "drat_s": 2.6, "drat": true, "pass": true}
+m=19 N=166 {"tag": "transv_k5_m19_N166", "lower_ok": true, "solve_s": 6.8, "unsat": true, "drat_s": 8.4, "drat": true, "pass": true}
+m=20 N=168 {"tag": "transv_k5_m20_N168", "lower_ok": true, "solve_s": 7.1, "unsat": true, "drat_s": 8.8, "drat": true, "pass": true}
+m=21 N=181 {"tag": "transv_k5_m21_N181", "lower_ok": true, "solve_s": 21.0, "unsat": true, "drat_s": 32.6, "drat": true, "pass": true}
+m=22 N=190 {"tag": "transv_k5_m22_N190", "lower_ok": true, "solve_s": 22.2, "unsat": true, "drat_s": 33.5, "drat": true, "pass": true}
+m=23 N=191 {"tag": "transv_k5_m23_N191", "lower_ok": true, "solve_s": 29.6, "unsat": true, "drat_s": 42.4, "drat": true, "pass": true}
+m=25 N=220 {"tag": "transv_k5_m25_N220", "lower_ok": true, "solve_s": 25.0, "unsat": true, "drat_s": 23.8, "drat": true, "pass": true}
+m=24 N=203 {"tag": "transv_k5_m24_N203", "lower_ok": true, "solve_s": 38.0, "unsat": true, "drat_s": 32.5, "drat": true, "pass": true}
+m=26 N=222 {"tag": "transv_k5_m26_N222", "lower_ok": true, "solve_s": 87.1, "unsat": true, "drat_s": 213.8, "drat": true, "pass": true}
+m=27 N=228 {"tag": "transv_k5_m27_N228", "lower_ok": true, "solve_s": 367.6, "unsat": true, "drat_s": 648.8, "drat": true, "pass": true}
+14:28 STOPPED: replaced by component-wise certifier certify_comp.py (monolithic proofs too slow beyond m~27)

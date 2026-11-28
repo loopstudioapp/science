@@ -1,0 +1,7 @@
+- 2026-11-28 13:26 UTC: oeis.org live entries fetched (JSON): all target sequences unchanged since 2014 (A143891: 2018), keyword "more", no b-files, no extensions. Only family member extended recently: A143892 (90-degree rotation; a(15)-a(22) by Luca J. Dee, Sep 06 2026; not claimed here).
+- 2026-11-28 13:26-13:28 UTC: oeis.org/draft/A1438xx: "No pending changes" for every target (A143871-A143893).
+- 2026-11-28 13:26-13:28 UTC: lefttosolve.com/p/oeis-a1438xx: HTTP 404 (no page) for every target.
+- 2026-11-28 ~13:30 UTC: web search for the sequence names/numbers: only oeis.org pages.
+- 2026-11-28 13:53 UTC: GitHub mirror oeis/oeisdata seq/A143/*.seq: data identical to the live entries fetched at 13:26 (no new terms, no b-file links).
+- 2026-11-28 14:21+ UTC: gh search/repositories and search/code for the A-number (see ghsearch.txt in code dir): 0 repositories; code hits are unrelated substring matches (no OEIS-results repos).
+- Draft re-check: **draft check pending** (oeis.org blocked our IP at 13:48 UTC; lead will batch the final draft checks).

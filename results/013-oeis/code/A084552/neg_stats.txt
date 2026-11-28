@@ -1,0 +1,14 @@
+n=2 notPSD_in_list=0 A085658 PSD labeled   = 2 A038379 PSD sum 2^e   = 3 A085657 PD labeled    = 2 A085656 PD sum 2^e    = 3 unlabeled PSD=2 PSDconnected=1 PD=2 PDconnected=1 
+n=3 notPSD_in_list=0 A085658 PSD labeled   = 8 A038379 PSD sum 2^e   = 27 A085657 PD labeled    = 7 A085656 PD sum 2^e    = 19 unlabeled PSD=4 PSDconnected=2 PD=3 PDconnected=1 
+n=4 notPSD_in_list=0 A085658 PSD labeled   = 45 A038379 PSD sum 2^e   = 281 A085657 PD labeled    = 38 A085656 PD sum 2^e    = 201 unlabeled PSD=8 PSDconnected=3 PD=6 PDconnected=2 
+n=5 notPSD_in_list=0 A085658 PSD labeled   = 338 A038379 PSD sum 2^e   = 3945 A085657 PD labeled    = 286 A085656 PD sum 2^e    = 3001 unlabeled PSD=14 PSDconnected=4 PD=9 PDconnected=2 
+n=6 notPSD_in_list=0 A085658 PSD labeled   = 3178 A038379 PSD sum 2^e   = 70635 A085657 PD labeled    = 2686 A085656 PD sum 2^e    = 55291 unlabeled PSD=26 PSDconnected=5 PD=16 PDconnected=3 
+n=7 notPSD_in_list=0 A085658 PSD labeled   = 34346 A038379 PSD sum 2^e   = 1437555 A085657 PD labeled    = 28512 A085656 PD sum 2^e    = 1115003 unlabeled PSD=44 PSDconnected=6 PD=24 PDconnected=3 
+n=8 notPSD_in_list=0 A085658 PSD labeled   = 396659 A038379 PSD sum 2^e   = 30357425 A085657 PD labeled    = 312572 A085656 PD sum 2^e    = 21837649 unlabeled PSD=76 PSDconnected=6 PD=39 PDconnected=3 
+n=9 notPSD_in_list=0 A085658 PSD labeled   = 4694705 A038379 PSD sum 2^e   = 628337745 A085657 PD labeled    = 3337588 A085656 PD sum 2^e    = 373215601 unlabeled PSD=125 PSDconnected=5 PD=57 PDconnected=2 
+n=10 notPSD_in_list=0 A085658 PSD labeled   = 58282004 A038379 PSD sum 2^e   = 13360014675 A085657 PD labeled    = 40963216 A085656 PD sum 2^e    = 8282131891 unlabeled PSD=207 PSDconnected=4 PD=88 PDconnected=2 
+n=11 notPSD_in_list=0 A085658 PSD labeled   = 828283594 A038379 PSD sum 2^e   = 352837190475 A085657 PD labeled    = 573844316 A085656 PD sum 2^e    = 215854505571 unlabeled PSD=334 PSDconnected=4 PD=128 PDconnected=2 
+n=12 notPSD_in_list=0 A085658 PSD labeled   = 13159699603 A038379 PSD sum 2^e   = 10477932551625 A085657 PD labeled    = 8949110512 A085656 PD sum 2^e    = 6302376094873 unlabeled PSD=541 PSDconnected=4 PD=193 PDconnected=2 
+n=13 notPSD_in_list=0 A085658 PSD labeled   = 227696455812 A038379 PSD sum 2^e   = 336464967063225 A085657 PD labeled    = 151590369152 A085656 PD sum 2^e    = 199697489294889 unlabeled PSD=853 PSDconnected=4 PD=276 PDconnected=2 
+n=14 notPSD_in_list=0 A085658 PSD labeled   = 4225419353500 A038379 PSD sum 2^e   = 11599203327586875 A085657 PD labeled    = 2730279016648 A085656 PD sum 2^e    = 6689344914997291 unlabeled PSD=1343 PSDconnected=4 PD=403 PDconnected=2 
+n=15 notPSD_in_list=0 A085658 PSD labeled   = 82863291039062 A038379 PSD sum 2^e   = 421645073823648675 A085657 PD labeled    = 51532231588216 A085656 PD sum 2^e    = 232747043893760971 unlabeled PSD=2083 PSDconnected=4 PD=570 PDconnected=2 

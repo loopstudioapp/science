@@ -1,0 +1,4 @@
+13:26 START primes_m5_3_4 n0=141 host=vm
+13:27 primes_m5_3_4 n=141 s SATISFIABLE 75s
+13:38 START primes_m5_3_4 n0=142 host=vm
+14:12 primes_m5_3_4 n=142 s UNSATISFIABLE 2041s

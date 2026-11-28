@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use these results or data, please cite them as below."
+title: "New records in combinatorics and discrete geometry (November 2026)"
+type: dataset
+authors:
+  - name: "Loop"
+    alias: "loopstudioapp"
+repository-code: "https://github.com/loopstudioapp/science"
+url: "https://github.com/loopstudioapp/science"
+license: CC-BY-4.0
+version: "1.0.0"
+date-released: "2026-11-28"
+abstract: >-
+  New records and exact values with full witnesses and independent checkers:
+  linear codes over GF(5), GF(7), GF(8); binary constant-weight codes; mixed
+  binary/ternary codes; complex line packings; biregular cages; girth-extremal
+  graphs; edge-girth-regular graphs; rectilinear crossing numbers; mixed graphs;
+  regular graphs without (g+1)-cycles; Zarankiewicz numbers z(m,n;2,3);
+  Green-Tao numbers; OEIS sequence extensions; circle packings in rectangles;
+  harmonic energy on spheres; median selection networks; a book-graph Ramsey bound.
+keywords:
+  - combinatorics
+  - coding theory
+  - extremal graph theory
+  - cages
+  - Ramsey theory
+  - Green-Tao numbers
+  - packings
+  - sorting networks
+  - SAT
+  - Lean 4

@@ -1,0 +1,2 @@
+m=3: Witt-product equals formula for n=1..30: True
+m=9: Witt-product equals formula for n=1..30: True

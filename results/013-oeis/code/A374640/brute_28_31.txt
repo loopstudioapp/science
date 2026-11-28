@@ -1,0 +1,4 @@
+n=28 identical=29005987 distinct=11284964
+n=29 identical=55321015 distinct=20577112
+n=30 identical=105570219 distinct=37499508
+n=31 identical=201569648 distinct=68304795

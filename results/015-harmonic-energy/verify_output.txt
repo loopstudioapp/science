@@ -1,0 +1,8 @@
+N=53 n=19
+table 5.8053952700  margin(table - upper) = 0.00431356782598  required >= 1.0e-9  ->  RECORD
+N=54 n=19
+table 6.1236109997  margin(table - upper) = 0.00654982596077  required >= 1.0e-9  ->  RECORD
+N=47 n=13
+table 36.8682642634  margin(table - upper) = 0.0719506373863  required >= 1.0e-9  ->  RECORD
+N=48 n=13
+table 38.7317020993  margin(table - upper) = 0.181735712515  required >= 1.0e-9  ->  RECORD

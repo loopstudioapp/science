@@ -1,0 +1,28 @@
+⚠ [18309/18312] Replayed Codes.Basic
+warning: Codes/Basic.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18310/18312] Ran Codes.Basic:irArts
+warning: Codes/Basic.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18311/18312] Built Codes.Q5_43_9_25 (705s)
+warning: Codes/Basic.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Codes/Basic.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: Codes/Q5_43_9_25.lean:74:0: 'Codes.Q5_43_9_25.minWeight_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Codes.Q5_43_9_25.check_Gdata._native.native_decide.ax_1_1]
+info: Codes/Q5_43_9_25.lean:75:0: 'Codes.Q5_43_9_25.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Codes/Q5_43_9_25.lean:76:0: 'Codes.Q5_43_9_25.minDist_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Codes.Q5_43_9_25.check_Gdata._native.native_decide.ax_1_1]
+info: Codes/Q5_43_9_25.lean:77:0: 'Codes.Q5_43_9_25.rank_G' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Codes.Q5_43_9_25.check_Gdata._native.native_decide.ax_1_1]
+⚠ [18312/18312] Ran Codes.Q5_43_9_25:irArts
+warning: Codes/Basic.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Codes/Basic.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18312 jobs).
+
+real	16m19.447s
+user	7m4.233s
+sys	0m10.684s

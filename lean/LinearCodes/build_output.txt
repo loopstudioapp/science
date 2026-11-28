@@ -1,0 +1,40 @@
+⚠ [18309/18317] Built Codes.Basic (3.3s)
+⚠ [18310/18317] Ran Codes.Basic:irArts
+⚠ [18311/18317] Built Codes.Q5_33_8_19 (73s)
+info: Codes/Q5_33_8_19.lean:72:0: 'Codes.Q5_33_8_19.minWeight_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Codes.Q5_33_8_19.check_Gdata._native.native_decide.ax_1_1]
+info: Codes/Q5_33_8_19.lean:73:0: 'Codes.Q5_33_8_19.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Codes/Q5_33_8_19.lean:74:0: 'Codes.Q5_33_8_19.minDist_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Codes.Q5_33_8_19.check_Gdata._native.native_decide.ax_1_1]
+info: Codes/Q5_33_8_19.lean:75:0: 'Codes.Q5_33_8_19.rank_G' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Codes.Q5_33_8_19.check_Gdata._native.native_decide.ax_1_1]
+⚠ [18312/18317] Ran Codes.Q5_33_8_19:irArts
+⚠ [18313/18317] Built Codes.Q5_46_9_27 (490s)
+info: Codes/Q5_46_9_27.lean:74:0: 'Codes.Q5_46_9_27.minWeight_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Codes.Q5_46_9_27.check_Gdata._native.native_decide.ax_1_1]
+info: Codes/Q5_46_9_27.lean:75:0: 'Codes.Q5_46_9_27.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Codes/Q5_46_9_27.lean:76:0: 'Codes.Q5_46_9_27.minDist_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Codes.Q5_46_9_27.check_Gdata._native.native_decide.ax_1_1]
+info: Codes/Q5_46_9_27.lean:77:0: 'Codes.Q5_46_9_27.rank_G' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Codes.Q5_46_9_27.check_Gdata._native.native_decide.ax_1_1]
+⚠ [18314/18317] Ran Codes.Q5_46_9_27:irArts
+⚠ [18315/18317] Built Codes (3.1s)
+⚠ [18316/18317] Ran Codes:irArts
+✔ [18317/18317] Ran Codes/Codes:default
+Build completed successfully (18317 jobs).
+
+real	8m27.040s
+user	9m16.656s
+sys	0m7.352s

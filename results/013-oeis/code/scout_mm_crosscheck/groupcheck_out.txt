@@ -1,0 +1,1 @@
+classical-group formula agrees with prod c_k for n=1..60: True

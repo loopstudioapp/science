@@ -1,0 +1,7 @@
+prof/z11_13_2_3_E59_r5_c3: independent enumeration 5x16=80 cases; prof dir has 80; missing=0 extra=0
+crosscheck glucose4: all 80 cases UNSAT in 65s
+prof/z13_12_2_3_E65_r5_c4: independent enumeration 1x62=62 cases; prof dir has 62; missing=0 extra=0
+crosscheck glucose4: all 62 cases UNSAT in 26s
+enc2 z(12,10;2,3) E=54 rmin=4 cmin=4 solver=glucose4 collex=True: UNSAT 511.5s
+prof/z13_13_2_3_E68_r5_c4: independent enumeration 3x50=150 cases; prof dir has 150; missing=0 extra=0
+crosscheck glucose4: all 150 cases UNSAT in 111s

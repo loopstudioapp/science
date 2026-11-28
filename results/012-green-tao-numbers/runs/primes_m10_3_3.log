@@ -1,0 +1,5 @@
+13:27 START primes_m10_3_3 n0=70 host=vm
+13:27 primes_m10_3_3 n=70 s SATISFIABLE 2s
+13:32 primes_m10_3_3 n=71 s UNSATISFIABLE 343s
+{"lower_ok": true, "solve_s": 342.9, "unsat": true, "drat_s": 628.3, "drat": true, "tag": "primes_m10_3_3_N71"}
+13:49 DONE primes_m10_3_3 value=71

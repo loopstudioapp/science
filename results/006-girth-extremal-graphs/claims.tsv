@@ -1,0 +1,86 @@
+girth_at_least	n	previous_lower_bound	previous_source	new_lower_bound	graph_file
+7	57	105	ABD2010 Table 3	107	graphs/g7_n57.txt
+7	58	107	ABD2010 Table 3	110	graphs/g7_n58.txt
+7	59	109	ABD2010 Table 3; implied by Exoo (4,7)-graph, 67 vertices: <= 110	112	graphs/g7_n59.txt
+7	60	112	ABD2010 Table 3; implied by Exoo (4,7)-graph, 67 vertices: <= 113	115	graphs/g7_n60.txt
+7	61	115	ABD2010 Table 3	117	graphs/g7_n61.txt
+7	62	117	ABD2010 Table 3; implied by Exoo (4,7)-graph, 67 vertices: <= 118	120	graphs/g7_n62.txt
+7	63	120	ABD2010 Table 3; implied by Exoo (4,7)-graph, 67 vertices: <= 121	122	graphs/g7_n63.txt
+7	64	123	ABD2010 Table 3; implied by Exoo (4,7)-graph, 67 vertices: <= 124	125	graphs/g7_n64.txt
+7	69	137	ABD2010 Table 3	138	graphs/g7_n69.txt
+7	87	178	ABD2010 Table 3	179	graphs/g7_n87.txt
+7	88	180	ABD2010 Table 3	182	graphs/g7_n88.txt
+7	89	182	ABD2010 Table 3	185	graphs/g7_n89.txt
+7	90	184	ABD2010 Table 3	188	graphs/g7_n90.txt
+7	91	186	ABD2010 Table 3	190	graphs/g7_n91.txt
+7	92	188	ABD2010 Table 3	191	graphs/g7_n92.txt
+7	93	190	ABD2010 Table 3	194	graphs/g7_n93.txt
+7	94	193	ABD2010 Table 3	197	graphs/g7_n94.txt
+7	95	196	ABD2010 Table 3	200	graphs/g7_n95.txt
+7	96	198	ABD2010 Table 3	202	graphs/g7_n96.txt
+7	97	201	ABD2010 Table 3	205	graphs/g7_n97.txt
+7	98	204	ABD2010 Table 3	207	graphs/g7_n98.txt
+7	99	206	ABD2010 Table 3	210	graphs/g7_n99.txt
+7	100	209	ABD2010 Table 3	213	graphs/g7_n100.txt
+7	101	212	ABD2010 Table 3	216	graphs/g7_n101.txt
+7	102	214	ABD2010 Table 3	219	graphs/g7_n102.txt
+7	103	217	ABD2010 Table 3	221	graphs/g7_n103.txt
+7	104	220	ABD2010 Table 3	224	graphs/g7_n104.txt
+7	105	223	ABD2010 Table 3	228	graphs/g7_n105.txt
+7	106	225	ABD2010 Table 3	231	graphs/g7_n106.txt
+7	107	228	ABD2010 Table 3	233	graphs/g7_n107.txt
+7	108	231	ABD2010 Table 3	237	graphs/g7_n108.txt
+7	109	234	ABD2010 Table 3	240	graphs/g7_n109.txt
+7	110	237	ABD2010 Table 3	243	graphs/g7_n110.txt
+7	111	240	ABD2010 Table 3	246	graphs/g7_n111.txt
+7	112	243	ABD2010 Table 3	249	graphs/g7_n112.txt
+7	113	246	ABD2010 Table 3	252	graphs/g7_n113.txt
+7	114	249	ABD2010 Table 3	255	graphs/g7_n114.txt
+7	115	252	ABD2010 Table 3	258	graphs/g7_n115.txt
+7	116	255	ABD2010 Table 3	260	graphs/g7_n116.txt
+7	117	258	ABD2010 Table 3	264	graphs/g7_n117.txt
+7	118	261	ABD2010 Table 3	267	graphs/g7_n118.txt
+7	119	265	ABD2010 Table 3	270	graphs/g7_n119.txt
+7	120	268	ABD2010 Table 3	273	graphs/g7_n120.txt
+7	121	271	ABD2010 Table 3	277	graphs/g7_n121.txt
+7	122	274	ABD2010 Table 3	280	graphs/g7_n122.txt
+7	123	278	ABD2010 Table 3	283	graphs/g7_n123.txt
+7	124	281	ABD2010 Table 3	287	graphs/g7_n124.txt
+7	125	284	ABD2010 Table 3	290	graphs/g7_n125.txt
+7	126	287	ABD2010 Table 3	293	graphs/g7_n126.txt
+7	127	291	ABD2010 Table 3	297	graphs/g7_n127.txt
+7	128	294	ABD2010 Table 3	300	graphs/g7_n128.txt
+7	129	297	ABD2010 Table 3	303	graphs/g7_n129.txt
+7	130	301	ABD2010 Table 3	306	graphs/g7_n130.txt
+7	131	305	ABD2010 Table 3	309	graphs/g7_n131.txt
+7	132	308	ABD2010 Table 3	313	graphs/g7_n132.txt
+7	133	311	ABD2010 Table 3	316	graphs/g7_n133.txt
+7	134	314	ABD2010 Table 3	319	graphs/g7_n134.txt
+7	135	317	ABD2010 Table 3	323	graphs/g7_n135.txt
+7	136	320	ABD2010 Table 3	326	graphs/g7_n136.txt
+7	137	323	ABD2010 Table 3	330	graphs/g7_n137.txt
+7	138	327	ABD2010 Table 3	333	graphs/g7_n138.txt
+7	139	330	ABD2010 Table 3	336	graphs/g7_n139.txt
+7	140	333	ABD2010 Table 3; implied by (5,7)-graph on 152 vertices (Exoo / Abreu et al.): <= 334	340	graphs/g7_n140.txt
+7	141	337	ABD2010 Table 3	343	graphs/g7_n141.txt
+7	142	340	ABD2010 Table 3; implied by (5,7)-graph on 152 vertices (Exoo / Abreu et al.): <= 341	347	graphs/g7_n142.txt
+7	143	343	ABD2010 Table 3; implied by (5,7)-graph on 152 vertices (Exoo / Abreu et al.): <= 344	350	graphs/g7_n143.txt
+7	144	347	ABD2010 Table 3; implied by (5,7)-graph on 152 vertices (Exoo / Abreu et al.): <= 348	354	graphs/g7_n144.txt
+7	145	351	ABD2010 Table 3; implied by (5,7)-graph on 152 vertices (Exoo / Abreu et al.): <= 352	358	graphs/g7_n145.txt
+7	146	354	ABD2010 Table 3; implied by (5,7)-graph on 152 vertices (Exoo / Abreu et al.): <= 355	361	graphs/g7_n146.txt
+7	147	357	ABD2010 Table 3; implied by (5,7)-graph on 152 vertices (Exoo / Abreu et al.): <= 359	365	graphs/g7_n147.txt
+7	148	361	ABD2010 Table 3; implied by (5,7)-graph on 152 vertices (Exoo / Abreu et al.): <= 363	369	graphs/g7_n148.txt
+7	149	365	ABD2010 Table 3; implied by (5,7)-graph on 152 vertices (Exoo / Abreu et al.): <= 367	372	graphs/g7_n149.txt
+7	150	368	ABD2010 Table 3; implied by (5,7)-graph on 152 vertices (Exoo / Abreu et al.): <= 371	376	graphs/g7_n150.txt
+7	151	372	ABD2010 Table 3; implied by (5,7)-graph on 152 vertices (Exoo / Abreu et al.): <= 375	380	graphs/g7_n151.txt
+7	152	376	ABD2010 Table 3; implied by (5,7)-graph on 152 vertices (Exoo / Abreu et al.): <= 380	384	graphs/g7_n152.txt
+7	153	379	ABD2010 Table 3; implied by (5,7)-graph on 152 vertices (Exoo / Abreu et al.): <= 381	388	graphs/g7_n153.txt
+7	154	383	ABD2010 Table 3	392	graphs/g7_n154.txt
+7	155	387	ABD2010 Table 3	396	graphs/g7_n155.txt
+7	156	391	ABD2010 Table 3	401	graphs/g7_n156.txt
+7	157	395	ABD2010 Table 3	402	graphs/g7_n157.txt
+7	158	399	ABD2010 Table 3	404	graphs/g7_n158.txt
+7	159	403	ABD2010 Table 3	406	graphs/g7_n159.txt
+7	299	909	ABD2010 Table 3	912	graphs/g7_n299.txt
+8	64	114	AD2010 Thm 7	115	graphs/g8_n64.txt
+8	65	117	AD2010 Thm 7	118	graphs/g8_n65.txt

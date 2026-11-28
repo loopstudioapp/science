@@ -1,0 +1,14 @@
+# A235457: Number of non-equivalent (mod D_4) ways to arrange 6 points on an n X n square grid so that no three points are collinear.
+3 1
+4 142
+5 4699
+6 77970
+7 672506
+8 4338248
+9 21167201
+10 85351595
+11 294664274
+12 911848844
+13 2528561187
+14 6501165477
+15 15553167382

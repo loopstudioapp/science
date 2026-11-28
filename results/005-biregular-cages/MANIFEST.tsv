@@ -1,0 +1,133 @@
+# Definition checked: simple graph (no loops/multi-edges); every vertex degree is r or m (r<m), BOTH degrees present; girth exactly g. No other requirement in 2411.17351 (Def: graph of girth g with vertices of degrees r and m, 2<=r<m).
+# Old value = upper bound in Tables 5-14 of 2411.17351v1 (identical in Ars Math. Contemp. 27 (2027) #P1.02, published online 2026-11-26). Files: edge lists, header "n m", 0-based vertices.
+r	m	g	old_ub	lower_bound	new_order	graph_file	independent_check	construction
+3	4	15	959	509	928	/home/user/work/cages/final/r3_m4_g15_n928.el	True	excision: delete 8 vertices from seed, add 16 edges
+3	4	17	2880	1021	2550	/home/user/work/cages/final/r3_m4_g17_n2550.el	pending	excision: delete 10 vertices from seed, add 20 edges
+3	4	18	5120	1320	4312	/home/user/work/cages/final/r3_m4_g18_n4312.el	pending	excision: delete 12 vertices from seed, add 24 edges
+3	4	19	8647	2045	5364	/home/user/work/cages/final/r3_m4_g19_n5364.el	pending	excision: delete 12 vertices from seed, add 24 edges
+3	5	11	228	156	220	/home/user/work/cages/final/r3_m5_g11_n220.el	True	glue k=1 vertex-copies, l=1 edge-copies, p=0 pendant-copy, s=4 identified points
+3	5	13	672	316	538	/home/user/work/cages/final/r3_m5_g13_n538.el	True	glue k=1 vertex-copies, l=1 edge-copies, p=0 pendant-copy, s=6 identified points
+3	5	15	1538	636	1230	/home/user/work/cages/final/r3_m5_g15_n1230.el	True	glue k=1 vertex-copies, l=1 edge-copies, p=0 pendant-copy, s=10 identified points
+3	5	17	5184	1276	4078	/home/user/work/cages/final/r3_m5_g17_n4078.el	True	glue k=1 vertex-copies, l=1 edge-copies, p=0 pendant-copy, s=18 identified points
+3	5	18	5186	1618	5098	/home/user/work/cages/final/r3_m5_g18_n5098.el	True	glue k=1 vertex-copies, l=1 edge-copies, p=0 pendant-copy, s=22 identified points
+3	5	19	1047752	2556	8626	/home/user/work/cages/final/r3_m5_g19_n8626.el	True	glue k=1 vertex-copies, l=1 edge-copies, p=0 pendant-copy, s=22 identified points
+3	5	20	1047754	3240	10718	/home/user/work/cages/final/r3_m5_g20_n10718.el	True	glue k=1 vertex-copies, l=1 edge-copies, p=0 pendant-copy, s=34 identified points
+3	6	16	1898	955	1853	/home/user/work/cages/final/r3_m6_g16_n1853.el	True	glue k=2 vertex-copies, l=0 edge-copies, p=0 pendant-copy, s=19 identified points
+3	7	10	182	134	178	/home/user/work/cages/final/r3_m7_g10_n178.el	True	hub-glue: V(r3_n70_1.el) + H4(r3_n112_1.el) at 2 points
+3	7	13	810	442	804	/home/user/work/cages/final/r3_m7_g13_n804.el	True	glue k=1 vertex-copies, l=2 edge-copies, p=0 pendant-copy, s=6 identified points
+3	7	15	1850	890	1548	/home/user/work/cages/final/r3_m7_g15_n1548.el	True	hub-glue: V(r3_n620_1.el) + H4(r3_n936_1.el) at 4 points
+3	7	17	6048	1786	4592	/home/user/work/cages/final/r3_m7_g17_n4592.el	True	hub-glue: V(r3_n2048_1.el) + H4(r3_n2560_1.el) at 8 points
+3	7	19	12948	3578	9680	/home/user/work/cages/final/r3_m7_g19_n9680.el	True	hub-glue: V(r3_n4324_1.el) + H4(r3_n5376_1.el) at 10 points
+3	7	20	16090	4432	16060	/home/user/work/cages/final/r3_m7_g20_n16060.el	True	glue k=1 vertex-copies, l=2 edge-copies, p=0 pendant-copy, s=34 identified points
+3	8	10	206	151	202	/home/user/work/cages/final/r3_m8_g10_n202.el	True	glue k=2 vertex-copies, l=1 edge-copies, p=0 pendant-copy, s=4 identified points
+3	8	16	2876	1252	2772	/home/user/work/cages/final/r3_m8_g16_n2772.el	True	glue k=2 vertex-copies, l=1 edge-copies, p=0 pendant-copy, s=18 identified points
+3	8	17	5185	2041	5102	/home/user/work/cages/final/r3_m8_g17_n5102.el	True	hub-glue: H4(r3_n2560_1.el) + H4(r3_n2560_1.el) at 6 points
+3	8	18	8065	2511	7636	/home/user/work/cages/final/r3_m8_g18_n7636.el	True	glue k=2 vertex-copies, l=1 edge-copies, p=0 pendant-copy, s=22 identified points
+3	8	19	1047845	4089	10722	/home/user/work/cages/final/r3_m8_g19_n10722.el	True	hub-glue: H4(r3_n5376_1.el) + H4(r3_n5376_1.el) at 10 points
+3	8	20	1571768	5028	16060	/home/user/work/cages/final/r3_m8_g20_n16060.el	True	glue k=2 vertex-copies, l=1 edge-copies, p=0 pendant-copy, s=34 identified points
+3	9	16	2836	1400	2770	/home/user/work/cages/final/r3_m9_g16_n2770.el	True	glue k=3 vertex-copies, l=0 edge-copies, p=0 pendant-copy, s=19 identified points
+3	9	17	6488	2296	6106	/home/user/work/cages/final/r3_m9_g17_n6106.el	True	glue k=3 vertex-copies, l=0 edge-copies, p=0 pendant-copy, s=19 identified points
+3	10	10	272	186	246	/home/user/work/cages/final/r3_m10_g10_n246.el	True	hub-glue: V(r3_n70_1.el) + V(r3_n70_1.el) + H4(r3_n112_1.el) at 2 points
+3	10	15	2460	1271	2158	/home/user/work/cages/final/r3_m10_g15_n2158.el	True	hub-glue: V(r3_n620_1.el) + V(r3_n620_1.el) + H4(r3_n936_1.el) at 6 points
+3	10	16	3796	1549	3690	/home/user/work/cages/final/r3_m10_g16_n3690.el	True	glue k=2 vertex-copies, l=2 edge-copies, p=0 pendant-copy, s=18 identified points
+3	10	18	10196	3106	9414	/home/user/work/cages/final/r3_m10_g18_n9414.el	True	hub-glue: V(r3_n2560_1.el) + V(r3_n2560_1.el) + H4(r3_n4324_1.el) at 10 points
+3	10	19	17248	5111	13994	/home/user/work/cages/final/r3_m10_g19_n13994.el	True	hub-glue: V(r3_n4324_1.el) + V(r3_n4324_1.el) + H4(r3_n5376_1.el) at 10 points
+3	10	20	21428	6221	21402	/home/user/work/cages/final/r3_m10_g20_n21402.el	True	glue k=2 vertex-copies, l=2 edge-copies, p=0 pendant-copy, s=34 identified points
+3	11	10	274	204	268	/home/user/work/cages/final/r3_m11_g10_n268.el	True	glue k=3 vertex-copies, l=1 edge-copies, p=0 pendant-copy, s=4 identified points
+3	11	15	3832	1398	2450	/home/user/work/cages/final/r3_m11_g15_n2450.el	True	glue k=3 vertex-copies, l=1 edge-copies, p=0 pendant-copy, s=10 identified points
+3	11	16	3834	1698	3690	/home/user/work/cages/final/r3_m11_g16_n3690.el	True	glue k=3 vertex-copies, l=1 edge-copies, p=0 pendant-copy, s=18 identified points
+3	11	17	9002	2806	7144	/home/user/work/cages/final/r3_m11_g17_n7144.el	True	hub-glue: V(r3_n2048_1.el) + H4(r3_n2560_1.el) + H4(r3_n2560_1.el) at 6 points
+3	11	18	523450	3404	10174	/home/user/work/cages/final/r3_m11_g18_n10174.el	True	glue k=3 vertex-copies, l=1 edge-copies, p=0 pendant-copy, s=22 identified points
+3	11	19	2095688	5622	15036	/home/user/work/cages/final/r3_m11_g19_n15036.el	True	hub-glue: V(r3_n4324_1.el) + H4(r3_n5376_1.el) + H4(r3_n5376_1.el) at 10 points
+3	11	20	2095690	6818	21402	/home/user/work/cages/final/r3_m11_g20_n21402.el	True	glue k=3 vertex-copies, l=1 edge-copies, p=0 pendant-copy, s=34 identified points
+3	12	16	3774	1845	3687	/home/user/work/cages/final/r3_m12_g16_n3687.el	True	glue k=4 vertex-copies, l=0 edge-copies, p=0 pendant-copy, s=19 identified points
+3	12	19	17221	6133	16078	/home/user/work/cages/final/r3_m12_g19_n16078.el	True	hub-glue: H4(r3_n5376_1.el) + H4(r3_n5376_1.el) + H4(r3_n5376_1.el) at 10 points
+3	13	10	338	240	314	/home/user/work/cages/final/r3_m13_g10_n314.el	True	hub-glue: V(r3_n70_1.el) + V(r3_n70_1.el) + V(r3_n70_1.el) + H4(r3_n112_1.el) at 2 points
+3	13	15	3070	1652	2772	/home/user/work/cages/final/r3_m13_g15_n2772.el	True	hub-glue: V(r3_n620_1.el) + V(r3_n620_1.el) + V(r3_n620_1.el) + H4(r3_n936_1.el) at 6 points
+3	13	16	4734	1994	4608	/home/user/work/cages/final/r3_m13_g16_n4608.el	True	glue k=3 vertex-copies, l=2 edge-copies, p=0 pendant-copy, s=18 identified points
+3	13	17	10820	3316	8680	/home/user/work/cages/final/r3_m13_g17_n8680.el	True	hub-glue: V(r3_n2048_1.el) + V(r3_n2048_1.el) + V(r3_n2048_1.el) + H4(r3_n2560_1.el) at 6 points
+3	13	18	12734	4000	11956	/home/user/work/cages/final/r3_m13_g18_n11956.el	True	hub-glue: V(r3_n2560_1.el) + V(r3_n2560_1.el) + V(r3_n2560_1.el) + H4(r3_n4324_1.el) at 12 points
+3	13	19	21548	6644	18316	/home/user/work/cages/final/r3_m13_g19_n18316.el	True	hub-glue: V(r3_n4324_1.el) + V(r3_n4324_1.el) + V(r3_n4324_1.el) + H4(r3_n5376_1.el) at 8 points
+3	13	20	26766	8010	26744	/home/user/work/cages/final/r3_m13_g20_n26744.el	True	glue k=3 vertex-copies, l=2 edge-copies, p=0 pendant-copy, s=34 identified points
+3	14	10	342	257	334	/home/user/work/cages/final/r3_m14_g10_n334.el	True	glue k=4 vertex-copies, l=1 edge-copies, p=0 pendant-copy, s=4 identified points
+3	14	16	4792	2142	4608	/home/user/work/cages/final/r3_m14_g16_n4608.el	True	glue k=4 vertex-copies, l=1 edge-copies, p=0 pendant-copy, s=18 identified points
+3	14	18	654312	4297	12712	/home/user/work/cages/final/r3_m14_g18_n12712.el	True	glue k=4 vertex-copies, l=1 edge-copies, p=0 pendant-copy, s=22 identified points
+3	14	19	2619611	7155	19360	/home/user/work/cages/final/r3_m14_g19_n19360.el	True	hub-glue: V(r3_n4324_1.el) + V(r3_n4324_1.el) + H4(r3_n5376_1.el) + H4(r3_n5376_1.el) at 8 points
+3	14	20	2619612	8606	26744	/home/user/work/cages/final/r3_m14_g20_n26744.el	True	glue k=4 vertex-copies, l=1 edge-copies, p=0 pendant-copy, s=34 identified points
+3	15	16	4712	2290	4604	/home/user/work/cages/final/r3_m15_g16_n4604.el	True	glue k=5 vertex-copies, l=0 edge-copies, p=0 pendant-copy, s=19 identified points
+3	15	17	10800	3826	9692	/home/user/work/cages/final/r3_m15_g17_n9692.el	True	hub-glue: V(r3_n2048_1.el) + H4(r3_n2560_1.el) + H4(r3_n2560_1.el) + H4(r3_n2560_1.el) at 6 points
+3	15	19	21520	7666	20404	/home/user/work/cages/final/r3_m15_g19_n20404.el	True	hub-glue: V(r3_n4324_1.el) + H4(r3_n5376_1.el) + H4(r3_n5376_1.el) + H4(r3_n5376_1.el) at 8 points
+3	16	10	404	292	382	/home/user/work/cages/final/r3_m16_g10_n382.el	True	hub-glue: V(r3_n70_1.el) + V(r3_n70_1.el) + V(r3_n70_1.el) + V(r3_n70_1.el) + H4(r3_n112_1.el) at 2 points
+3	16	15	3457	2033	3396	/home/user/work/cages/final/r3_m16_g15_n3396.el	True	hub-glue: V(r3_n620_1.el) + V(r3_n620_1.el) + V(r3_n620_1.el) + V(r3_n620_1.el) + H4(r3_n936_1.el) at 4 points
+3	16	18	15272	4892	14514	/home/user/work/cages/final/r3_m16_g18_n14514.el	True	hub-glue: V(r3_n2560_1.el) + V(r3_n2560_1.el) + V(r3_n2560_1.el) + V(r3_n2560_1.el) + H4(r3_n4324_1.el) at 10 points
+3	16	19	25848	8177	21448	/home/user/work/cages/final/r3_m16_g19_n21448.el	True	hub-glue: H4(r3_n5376_1.el) + H4(r3_n5376_1.el) + H4(r3_n5376_1.el) + H4(r3_n5376_1.el) at 8 points
+3	16	20	32104	9799	32086	/home/user/work/cages/final/r3_m16_g20_n32086.el	True	glue k=4 vertex-copies, l=2 edge-copies, p=0 pendant-copy, s=34 identified points
+3	17	10	410	310	400	/home/user/work/cages/final/r3_m17_g10_n400.el	True	glue k=5 vertex-copies, l=1 edge-copies, p=0 pendant-copy, s=4 identified points
+3	17	15	5748	2160	3670	/home/user/work/cages/final/r3_m17_g15_n3670.el	True	glue k=5 vertex-copies, l=1 edge-copies, p=0 pendant-copy, s=10 identified points
+3	17	16	5750	2588	5526	/home/user/work/cages/final/r3_m17_g16_n5526.el	True	glue k=5 vertex-copies, l=1 edge-copies, p=0 pendant-copy, s=18 identified points
+3	17	17	785172	4336	11228	/home/user/work/cages/final/r3_m17_g17_n11228.el	True	hub-glue: V(r3_n2048_1.el) + V(r3_n2048_1.el) + V(r3_n2048_1.el) + H4(r3_n2560_1.el) + H4(r3_n2560_1.el) at 6 points
+3	17	18	785174	5190	15250	/home/user/work/cages/final/r3_m17_g18_n15250.el	True	glue k=5 vertex-copies, l=1 edge-copies, p=0 pendant-copy, s=22 identified points
+3	17	19	3143532	8688	23664	/home/user/work/cages/final/r3_m17_g19_n23664.el	True	hub-glue: V(r3_n4324_1.el) + V(r3_n4324_1.el) + V(r3_n4324_1.el) + H4(r3_n5376_1.el) + H4(r3_n5376_1.el) at 10 points
+3	17	20	3143534	10396	32086	/home/user/work/cages/final/r3_m17_g20_n32086.el	True	glue k=5 vertex-copies, l=1 edge-copies, p=0 pendant-copy, s=34 identified points
+3	18	16	5650	2735	5521	/home/user/work/cages/final/r3_m18_g16_n5521.el	True	glue k=6 vertex-copies, l=0 edge-copies, p=0 pendant-copy, s=19 identified points
+3	18	19	25819	9199	24720	/home/user/work/cages/final/r3_m18_g19_n24720.el	True	hub-glue: V(r3_n4324_1.el) + V(r3_n4324_1.el) + H4(r3_n5376_1.el) + H4(r3_n5376_1.el) + H4(r3_n5376_1.el) at 8 points
+4	5	7	96	69	72	/home/user/work/cages/final/r4_m5_g7_n72.el	pending	excision: delete 8 vertices from seed, add 12 edges
+4	5	9	360	201	310	/home/user/work/cages/final/r4_m5_g9_n310.el	pending	excision: delete 10 vertices from seed, add 13 edges
+4	5	11	1260	606	718	/home/user/work/cages/final/r4_m5_g11_n718.el	pending	excision: delete 10 vertices from seed, add 14 edges
+4	5	12	1921	889	1456	/home/user/work/cages/final/r4_m5_g12_n1456.el	True	glue k=1 vertex-copies, l=0 edge-copies, p=1 pendant-copy, s=28 identified points
+4	6	9	383	241	312	/home/user/work/cages/final/r4_m6_g9_n312.el	True	excision: delete 8 vertices from seed, add 17 edges
+4	6	10	726	348	632	/home/user/work/cages/final/r4_m6_g10_n632.el	True	glue k=0 vertex-copies, l=2 edge-copies, p=0 pendant-copy, s=8 identified points
+4	7	7	142	92	130	/home/user/work/cages/final/r4_m7_g7_n130.el	True	glue k=1 vertex-copies, l=1 edge-copies, p=0 pendant-copy, s=4 identified points
+4	7	10	742	401	632	/home/user/work/cages/final/r4_m7_g10_n632.el	True	glue k=1 vertex-copies, l=1 edge-copies, p=0 pendant-copy, s=8 identified points
+4	8	8	151	148	150	/home/user/work/cages/final/r4_m8_g8_n150.el	True	glue k=2 vertex-copies, l=0 edge-copies, p=0 pendant-copy, s=10 identified points
+4	8	10	766	454	624	/home/user/work/cages/final/r4_m8_g10_n624.el	True	glue k=2 vertex-copies, l=0 edge-copies, p=0 pendant-copy, s=16 identified points
+4	8	11	1428	969	1404	/home/user/work/cages/final/r4_m8_g11_n1404.el	True	glue k=2 vertex-copies, l=0 edge-copies, p=0 pendant-copy, s=22 identified points
+4	8	12	1429	1372	1428	/home/user/work/cages/final/r4_m8_g12_n1428.el	True	glue k=2 vertex-copies, l=0 edge-copies, p=0 pendant-copy, s=28 identified points
+4	9	7	191	118	133	/home/user/work/cages/final/r4_m9_g7_n133.el	pending	piece-glue: ({4,5};7)-graph r4_m5_g7_n72.el glued at its 6 degree-5 vertices to a copy of r4_n67_1.el
+4	9	9	809	361	581	/home/user/work/cages/final/r4_m9_g9_n581.el	pending	piece-glue: ({4,5};9)-graph r4_m5_g9_n310.el glued at its 4 degree-5 vertices to a copy of r4_n275_1.el
+4	9	10	962	507	944	/home/user/work/cages/final/r4_m9_g10_n944.el	True	glue k=0 vertex-copies, l=3 edge-copies, p=0 pendant-copy, s=8 identified points
+4	9	11	2060	1090	1425	/home/user/work/cages/final/r4_m9_g11_n1425.el	pending	piece-glue: ({4,5};11)-graph r4_m5_g11_n718.el glued at its 6 degree-5 vertices to a copy of r4_n713_1.el
+4	10	9	961	401	586	/home/user/work/cages/final/r4_m10_g9_n586.el	pending	piece-glue: ({4,6};9)-graph r4_m6_g9_n312.el glued at its 1 degree-6 vertices to a copy of r4_n275_1.el
+4	10	10	1100	560	944	/home/user/work/cages/final/r4_m10_g10_n944.el	True	glue k=1 vertex-copies, l=2 edge-copies, p=0 pendant-copy, s=8 identified points
+4	10	11	2077	1211	1439	/home/user/work/cages/final/r4_m10_g11_n1439.el	True	hub-glue: V(r4_n713_1.el) + H6(r4_n728_1.el) at 1 points
+4	11	7	242	144	193	/home/user/work/cages/final/r4_m11_g7_n193.el	True	glue k=2 vertex-copies, l=1 edge-copies, p=0 pendant-copy, s=4 identified points
+4	11	8	302	199	236	/home/user/work/cages/final/r4_m11_g8_n236.el	True	glue k=2 vertex-copies, l=1 edge-copies, p=0 pendant-copy, s=2 identified points
+4	11	9	1094	441	809	/home/user/work/cages/final/r4_m11_g9_n809.el	True	glue k=2 vertex-copies, l=1 edge-copies, p=0 pendant-copy, s=8 identified points
+4	11	10	1322	613	944	/home/user/work/cages/final/r4_m11_g10_n944.el	True	glue k=2 vertex-copies, l=1 edge-copies, p=0 pendant-copy, s=8 identified points
+4	11	11	774841705	1332	2107	/home/user/work/cages/final/r4_m11_g11_n2107.el	True	glue k=2 vertex-copies, l=1 edge-copies, p=0 pendant-copy, s=16 identified points
+4	11	12	1549682436	1855	2180	/home/user/work/cages/final/r4_m11_g12_n2180.el	True	glue k=2 vertex-copies, l=1 edge-copies, p=0 pendant-copy, s=2 identified points
+4	12	8	222	216	220	/home/user/work/cages/final/r4_m12_g8_n220.el	True	glue k=3 vertex-copies, l=0 edge-copies, p=0 pendant-copy, s=10 identified points
+4	12	9	764	481	634	/home/user/work/cages/final/r4_m12_g9_n634.el	True	hub-glue: H6(r4_n320_1.el) + H6(r4_n320_1.el) at 2 points
+4	12	10	1148	666	928	/home/user/work/cages/final/r4_m12_g10_n928.el	True	glue k=3 vertex-copies, l=0 edge-copies, p=0 pendant-copy, s=16 identified points
+4	12	12	2130	2016	2128	/home/user/work/cages/final/r4_m12_g12_n2128.el	True	glue k=3 vertex-copies, l=0 edge-copies, p=0 pendant-copy, s=28 identified points
+4	13	7	268	170	194	/home/user/work/cages/final/r4_m13_g7_n194.el	pending	piece-glue: ({4,9};7)-graph r4_m9_g7_n133.el glued at its 6 degree-9 vertices to a copy of r4_n67_1.el
+4	13	9	1351	521	864	/home/user/work/cages/final/r4_m13_g9_n864.el	True	hub-glue: H6(r4_n320_1.el) + V(r4_n275_1.el) + E(r4_n275_1.el) at 2 points
+4	13	10	1458	719	1248	/home/user/work/cages/final/r4_m13_g10_n1248.el	True	glue k=3 vertex-copies, l=0 edge-copies, p=1 pendant-copy, s=16 identified points
+5	6	7	240	127	152	/home/user/work/cages/final/r5_m6_g7_n152.el	True	add one edge between two vertices at distance 6
+5	6	9	2556	511	1276	/home/user/work/cages/final/r5_m6_g9_n1276.el	pending	excision: delete 20 vertices from seed, add 34 edges
+5	6	11	5351	2047	2656	/home/user/work/cages/final/r5_m6_g11_n2656.el	pending	add one edge between two vertices at distance 10 (1344-1346) in the (5,11)-graph of order 2656
+5	7	7	290	148	152	/home/user/work/cages/final/r5_m7_g7_n152.el	True	delete edge 42-43 (both ends at distance 6 from vertex 40), join 40 to 42 and 43
+5	7	9	3852	596	1284	/home/user/work/cages/final/r5_m7_g9_n1284.el	pending	excision: delete 12 vertices from seed, add 21 edges
+5	7	10	3854	894	2650	/home/user/work/cages/final/r5_m7_g10_n2650.el	pending	excision: delete 6 vertices from seed, add 11 edges
+5	7	11	8040	2388	2656	/home/user/work/cages/final/r5_m7_g11_n2656.el	pending	delete edge 1346-1347 (both ends at distance >=10 from vertex 1344), join 1344 to 1346 and 1347
+5	9	9	2548	766	2096	/home/user/work/cages/final/r5_m9_g9_n2096.el	pending	glue k=1 vertex-copies, l=1 edge-copies, p=0 pendant-copy, s=16 identified points
+5	9	11	5352	3070	5290	/home/user/work/cages/final/r5_m9_g11_n5290.el	pending	glue k=1 vertex-copies, l=1 edge-copies, p=0 pendant-copy, s=22 identified points
+5	10	7	302	211	296	/home/user/work/cages/final/r5_m10_g7_n296.el	True	glue k=2 vertex-copies, l=0 edge-copies, p=0 pendant-copy, s=8 identified points
+5	10	8	324	300	323	/home/user/work/cages/final/r5_m10_g8_n323.el	True	glue k=2 vertex-copies, l=0 edge-copies, p=0 pendant-copy, s=17 identified points
+5	10	9	2586	851	2096	/home/user/work/cages/final/r5_m10_g9_n2096.el	pending	glue k=2 vertex-copies, l=0 edge-copies, p=0 pendant-copy, s=16 identified points
+5	10	10	2590	1212	2568	/home/user/work/cages/final/r5_m10_g10_n2568.el	pending	glue k=2 vertex-copies, l=0 edge-copies, p=0 pendant-copy, s=24 identified points
+5	10	11	5374	3411	5289	/home/user/work/cages/final/r5_m10_g11_n5289.el	pending	glue k=2 vertex-copies, l=0 edge-copies, p=0 pendant-copy, s=23 identified points
+5	10	12	5458	4860	5395	/home/user/work/cages/final/r5_m10_g12_n5395.el	pending	glue k=2 vertex-copies, l=0 edge-copies, p=0 pendant-copy, s=65 identified points
+5	11	7	322	232	300	/home/user/work/cages/final/r5_m11_g7_n300.el	True	mixed glue: copy0 = seed with pair augmentation (t=2), copy1 = plain seed, points identified
+5	11	8	236342	326	494	/home/user/work/cages/final/r5_m11_g8_n494.el	True	glue k=2 vertex-copies, l=0 edge-copies, p=1 pendant-copy, s=16 identified points
+5	11	9	9567232	936	2326	/home/user/work/cages/final/r5_m11_g9_n2326.el	pending	piece-glue: ({5,6};9)-graph r5_m6_g9_n1276.el glued at its 6 degree-6 vertices to a copy of r5_n1056_1.el
+5	11	10	19133096	1318	3864	/home/user/work/cages/final/r5_m11_g10_n3864.el	pending	glue k=2 vertex-copies, l=0 edge-copies, p=1 pendant-copy, s=24 identified points
+5	11	11	774843666	3752	5304	/home/user/work/cages/final/r5_m11_g11_n5304.el	pending	mixed glue: copy0 = seed with pair augmentation (t=4), copy1 = plain seed, points identified
+5	11	12	1549684438	5286	8126	/home/user/work/cages/final/r5_m11_g12_n8126.el	pending	glue k=2 vertex-copies, l=0 edge-copies, p=1 pendant-copy, s=64 identified points
+5	12	7	385	253	302	/home/user/work/cages/final/r5_m12_g7_n302.el	True	mixed glue: copy0 = seed with star augmentation (t=2), copy1 = plain seed, points identified
+5	12	9	3793	1021	2339	/home/user/work/cages/final/r5_m12_g9_n2339.el	pending	piece-glue: ({5,7};9)-graph r5_m7_g9_n1284.el glued at its 1 degree-7 vertices to a copy of r5_n1056_1.el
+5	12	10	3794	1424	3792	/home/user/work/cages/final/r5_m12_g10_n3792.el	pending	glue k=0 vertex-copies, l=3 edge-copies, p=0 pendant-copy, s=48 identified points
+5	12	11	7951	4093	5304	/home/user/work/cages/final/r5_m12_g11_n5304.el	pending	mixed glue: copy0 = seed with star augmentation (t=8), copy1 = plain seed, points identified
+5	13	7	386	274	320	/home/user/work/cages/final/r5_m13_g7_n320.el	True	hub-glue: V(r5_n152_1.el) + H8(r5_n170_1.el) at 1 points
+5	13	9	3802	1106	2348	/home/user/work/cages/final/r5_m13_g9_n2348.el	True	hub-glue: V(r5_n1056_1.el) + H8(r5_n1296_1.el) at 2 points
+5	13	11	7976	4434	5384	/home/user/work/cages/final/r5_m13_g11_n5384.el	pending	hub-glue: V(r5_n2656_z.el) + H8(r5_n2730_2.el) at 1 points

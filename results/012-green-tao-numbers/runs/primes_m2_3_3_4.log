@@ -1,0 +1,2 @@
+13:27 START primes_m2_3_3_4 n0=470 host=vm
+14:29 KILLED by plan (helper D, re-plan 14:35): n=470 running 62 min with no answer

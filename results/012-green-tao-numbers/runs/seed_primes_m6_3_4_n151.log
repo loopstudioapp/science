@@ -1,0 +1,3 @@
+14:30 START seed=1 host=vm
+14:30 START seed=2 host=vm
+14:50 STOPPED (hard stop 14:50, helper D): seeds 1 and 2 unfinished

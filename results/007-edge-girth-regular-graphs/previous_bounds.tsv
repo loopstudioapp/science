@@ -1,0 +1,30 @@
+k	g	lam	old_upper_bound	source
+3	9	4	408	GJ2024 (arXiv:2401.08271v2) Table 5(a): smallest vertex-transitive egr graph, n_vt(3,9,4)=408; upper bound only
+3	10	8	inf	GJ2024 Table 5(a): not listed, so no vertex-transitive egr graph up to 1280 vertices; no known graph
+3	12	20	234	GJ2024 Table 5(a): n_vt(3,12,20)=234; upper bound only
+4	5	4	inf	GJ2024 Table 2: no known graph (lower bound 30)
+5	5	6	inf	GJ2024 Table 3: no known graph (lower bound 36)
+5	5	4	66	GJ2024 Table 3: new upper bound 66 (lower bound 38; previous literature bound inf)
+6	5	5	inf	GJ2024 Table 4: no known graph (lower bound 57)
+6	5	7	inf	GJ2024 Table 4, row 7<=lam<=9: no known graph (lower bound 55)
+4	8	56	inf	GJ2024 Table 5(b): not listed, so no arc-transitive egr graph up to 640 vertices; no known graph
+6	5	4	910	GJ2024 Table 4: literature bound 910 [Jajcay-Kiss-Miklavic 2018, Th. 5.3]; no graph found in the paper's own search (lower bound 60)
+4	8	45	128	GJ2024 Table 5(b): n_at(4,8,45)=128; upper bound only
+6	5	1	inf	GJ2024 Table 4: no known graph (lower bound 65)
+6	5	2	7620	GJ2024 Table 4: literature bound 7620 [Jajcay-Kiss-Miklavic 2018, Th. 5.3] (lower bound 60)
+4	7	7	160	GJ2024 Table 5(b): n_at(4,7,7)=160; upper bound only
+6	5	6	inf	GJ2024 Table 4: no known graph (lower bound 60)
+4	8	44	inf	GJ2024 Table 5(b): not listed; no known graph
+4	8	33	160	GJ2024 Table 5(b): n_at(4,8,33)=160; upper bound only
+4	8	34	inf	GJ2024 Table 5(b): not listed; no known graph
+4	8	35	inf	GJ2024 Table 5(b): not listed; no known graph
+4	8	38	inf	GJ2024 Table 5(b): not listed; no known graph
+6	5	9	inf	GJ2024 Table 4, row 7<=lam<=9: no known graph (lower bound 55)
+4	6	6	64	GJ2024 Table 2: new upper bound 64 (lower bound 40)
+4	6	7	60	GJ2024 Table 2: new upper bound 60 (lower bound 39)
+5	5	2	60	GJ2024 Table 3: 60, matching literature bound 60 [Droogendijk, private communication 2024] (lower bound 44)
+6	5	10	inf	GJ2024 Table 4: no known graph (lower bound 52)
+4	6	3	60	GJ2024 Table 2: literature bound 60 [Droogendijk, private communication 2024]; the paper's own search found 90 (lower bound 45)
+4	6	5	81	GJ2024 Table 2: new upper bound 81 (lower bound 42)
+4	6	2	96	GJ2024 Table 2: new upper bound 96 (lower bound 51)
+4	6	1	84	GJ2024 Table 2: new upper bound 84, improving 1658880 [Jajcay-Kiss-Miklavic 2018, Th. 4.5] (lower bound 57)
