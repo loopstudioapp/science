@@ -8,7 +8,15 @@ authors:
 repository-code: "https://github.com/loopstudioapp/science"
 url: "https://github.com/loopstudioapp/science"
 license: CC-BY-4.0
-version: "1.0.0"
+version: "1.1.0"
+doi: "10.5281/zenodo.24630884"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24630884"
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.24630885"
+    description: "Version 1.0"
 date-released: "2026-11-28"
 abstract: >-
   New records and exact values with full witnesses and independent checkers:

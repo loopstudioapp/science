@@ -52,14 +52,16 @@ def main():
         bad += not ok
     d = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "drat_checks")
     if os.path.isdir(d):
-        total = 0
+        total = distinct = 0
         for name in sorted(os.listdir(d)):
             lines = [l.strip() for l in open(os.path.join(d, name)) if l.strip()]
-            v = sum(1 for l in lines if l.endswith("s VERIFIED"))
-            other = len(lines) - v
-            total += v
-            print("drat_checks/%s: %d 's VERIFIED' lines, %d other lines" % (name, v, other))
-        print("drat_checks total: %d 's VERIFIED'" % total)
+            ver = [l.split()[0] for l in lines if l.endswith("s VERIFIED")]
+            other = len(lines) - len(ver)
+            total += len(ver)
+            distinct += len(set(ver))
+            print("drat_checks/%s: %d 's VERIFIED' lines (%d distinct cases), %d other lines"
+                  % (name, len(ver), len(set(ver)), other))
+        print("drat_checks total: %d 's VERIFIED' lines, %d distinct cases" % (total, distinct))
     print("%d/%d witnesses OK" % (len(files) - bad, len(files)))
     sys.exit(1 if bad else 0)
 

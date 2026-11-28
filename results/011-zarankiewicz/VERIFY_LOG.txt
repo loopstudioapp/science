@@ -1,0 +1,23 @@
+# sh verify/run_all.sh 011   (run 2026-11-28T15:16Z)
++ python3 checkers/check_witness.py results/z11_13_2_3.txt results/z11_14_2_3.txt results/z11_15_2_3.txt results/z11_16_2_3.txt results/z12_11_2_3.txt results/z12_12_2_3.txt results/z12_13_2_3.txt results/z13_11_2_3.txt results/z13_12_2_3.txt results/z13_13_2_3.txt
+results/z11_13_2_3.txt: m=11 n=13 ones=58 max common columns of two rows=2 -> OK: z(11,13;2,3) >= 58
+results/z11_14_2_3.txt: m=11 n=14 ones=61 max common columns of two rows=2 -> OK: z(11,14;2,3) >= 61
+results/z11_15_2_3.txt: m=11 n=15 ones=65 max common columns of two rows=2 -> OK: z(11,15;2,3) >= 65
+results/z11_16_2_3.txt: m=11 n=16 ones=66 max common columns of two rows=2 -> OK: z(11,16;2,3) >= 66
+results/z12_11_2_3.txt: m=12 n=11 ones=58 max common columns of two rows=2 -> OK: z(12,11;2,3) >= 58
+results/z12_12_2_3.txt: m=12 n=12 ones=60 max common columns of two rows=2 -> OK: z(12,12;2,3) >= 60
+results/z12_13_2_3.txt: m=12 n=13 ones=63 max common columns of two rows=2 -> OK: z(12,13;2,3) >= 63
+results/z13_11_2_3.txt: m=13 n=11 ones=61 max common columns of two rows=2 -> OK: z(13,11;2,3) >= 61
+results/z13_12_2_3.txt: m=13 n=12 ones=64 max common columns of two rows=2 -> OK: z(13,12;2,3) >= 64
+results/z13_13_2_3.txt: m=13 n=13 ones=67 max common columns of two rows=2 -> OK: z(13,13;2,3) >= 67
+drat_checks/z10_16_2_3_E62_r6_c2.txt: 2 's VERIFIED' lines (2 distinct cases), 0 other lines
+drat_checks/z11_13_2_3_E59_r5_c3.txt: 80 's VERIFIED' lines (80 distinct cases), 0 other lines
+drat_checks/z11_16_2_3_E67_r6_c2.txt: 5 's VERIFIED' lines (5 distinct cases), 0 other lines
+drat_checks/z12_12_2_3_E61_r5_c3.txt: 34 's VERIFIED' lines (34 distinct cases), 0 other lines
+drat_checks/z13_10_2_3_E57_r4_c3.txt: 2004 's VERIFIED' lines (2004 distinct cases), 0 other lines
+drat_checks/z13_12_2_3_E65_r5_c4.txt: 62 's VERIFIED' lines (62 distinct cases), 0 other lines
+drat_checks/z13_13_2_3_E68_r5_c4.txt: 158 's VERIFIED' lines (150 distinct cases), 0 other lines
+drat_checks total: 2345 's VERIFIED' lines, 2337 distinct cases
+10/10 witnesses OK
+failures: 0
+exit status: 0

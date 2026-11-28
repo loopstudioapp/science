@@ -1,0 +1,14 @@
+# sh verify/run_all.sh 017   (run 2026-11-28, x86_64, nice -n 10)
+check2.py B4-B10_n27.txt B:4 B:10: N=27 GOOD
+check.py B4-B10_n27.txt B:4 B:10: N=27 GOOD
+check2.py K3_5-K2_3_n16.txt Kst:3,5 Kst:2,3: N=16 GOOD
+check.py K3_5-K2_3_n16.txt Kst:3,5 Kst:2,3: N=16 GOOD
+check2.py K2_6-K1_6_n14.txt Kst:2,6 Kst:1,6: N=14 GOOD
+check.py K2_6-K1_6_n14.txt Kst:2,6 Kst:1,6: N=14 GOOD
+check2.py K2_9-K2_5_n24.txt Kst:2,9 Kst:2,5: N=24 GOOD
+check.py K2_9-K2_5_n24.txt Kst:2,9 Kst:2,5: N=24 GOOD
+check2.py K2_9-K2_6_n26.txt Kst:2,9 Kst:2,6: N=26 GOOD
+check.py K2_9-K2_6_n26.txt Kst:2,9 Kst:2,6: N=26 GOOD
+check2.py K2_9-K2_7_n28.txt Kst:2,9 Kst:2,7: N=28 GOOD
+check.py K2_9-K2_7_n28.txt Kst:2,9 Kst:2,7: N=28 GOOD
+failures: 0

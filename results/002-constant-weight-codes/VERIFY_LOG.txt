@@ -1,0 +1,38 @@
+Verification log, family 002 (constant-weight codes). Run 2026-11-28 on a 4-core Linux container, Python 3 + numpy 2.5.3.
+
+Command (from repository root): nice -n 10 sh verify/run_all.sh 002
+(The first attempt failed on every row because the 002 block of run_all.sh read claims.tsv with too few fields,
+ so the size column swallowed the rest of the line; the block was fixed to read the extra columns and to check
+ that the printed size equals the claimed size. Output of the fixed run:)
+
++ python3 checkers/vcw.py codes/cwd6_Andw_38_6_5_735.txt 38 6 5
+vcw: n=38 d=6 w=5 size=735 min_distance=6 -> OK
++ python3 checkers/vcw.py codes/cwd6_Andw_44_6_6_6105.txt 44 6 6
+vcw: n=44 d=6 w=6 size=6105 min_distance=6 -> OK
++ python3 checkers/vcw.py codes/cwlnsb_Andw_32_8_7_517.txt 32 8 7
+vcw: n=32 d=8 w=7 size=517 min_distance=8 -> OK
++ python3 checkers/vcw.py codes/covmix_Andw_24_10_10_78.txt 24 10 10
+vcw: n=24 d=10 w=10 size=78 min_distance=10 -> OK
++ python3 checkers/vcw.py codes/cwloc_Andw_32_12_13_438.txt 32 12 13
+vcw: n=32 d=12 w=13 size=438 min_distance=12 -> OK
++ python3 checkers/vcw.py codes/cwloc_Andw_32_12_15_639.txt 32 12 15
+vcw: n=32 d=12 w=15 size=639 min_distance=12 -> OK
++ python3 checkers/vcw4.py codes/cwd4_Andw_A25_4_8.txt 25 8
+vcw4: n=25 d=4 w=8 size=47295 (w-1)-subsets 378360 distinct 378360 -> OK
++ python3 checkers/vcw4.py codes/cwd4_Andw_A29_4_7.txt 29 7
+vcw4: n=29 d=4 w=7 size=57978 (w-1)-subsets 405846 distinct 405846 -> OK
++ python3 checkers/vcw4.py codes/cwd4_Andw_A29_4_11.txt.gz 29 11
+vcw4: n=29 d=4 w=11 size=1266174 (w-1)-subsets 13927914 distinct 13927914 -> OK
++ python3 checkers/vcw4.py codes/cwd4_Andw_A25_4_9.txt.gz 25 9
+vcw4: n=25 d=4 w=9 size=89760 (w-1)-subsets 807840 distinct 807840 -> OK
++ python3 checkers/vcw4.py codes/cwd4_Andw_A26_4_9.txt.gz 26 9
+vcw4: n=26 d=4 w=9 size=129786 (w-1)-subsets 1168074 distinct 1168074 -> OK
++ python3 checkers/vcw4.py codes/cwd4_Andw_A26_4_10.txt.gz 26 10
+vcw4: n=26 d=4 w=10 size=222931 (w-1)-subsets 2229310 distinct 2229310 -> OK
++ python3 checkers/vcw4.py codes/cwd4_Andw_A30_4_13.txt.gz 30 13
+vcw4: n=30 d=4 w=13 size=4326517 (w-1)-subsets 56244721 distinct 56244721 -> OK
+failures: 0
+
+real	2m23.786s
+user	2m13.663s
+sys	0m10.974s

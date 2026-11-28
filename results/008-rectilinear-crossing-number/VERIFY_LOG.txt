@@ -1,0 +1,13 @@
+# sh verify/run_all.sh 008   (run 2026-11-28T15:13Z)
++ /tmp/tmp.RbGhu8eEF4/rcn point-sets/n091_cr995420.txt
+point-sets/n091_cr995420.txt n=91 subsets=2672670 convex4=995420
++ /tmp/tmp.RbGhu8eEF4/rcn point-sets/n096_cr1238541.txt
+point-sets/n096_cr1238541.txt n=96 subsets=3321960 convex4=1238541
++ /tmp/tmp.RbGhu8eEF4/rcn point-sets/n097_cr1292218.txt
+point-sets/n097_cr1292218.txt n=97 subsets=3464840 convex4=1292218
++ /tmp/tmp.RbGhu8eEF4/rcn point-sets/n098_cr1347447.txt
+point-sets/n098_cr1347447.txt n=98 subsets=3612280 convex4=1347447
++ /tmp/tmp.RbGhu8eEF4/rcn point-sets/n099_cr1404444.txt
+point-sets/n099_cr1404444.txt n=99 subsets=3764376 convex4=1404444
+failures: 0
+exit status: 0

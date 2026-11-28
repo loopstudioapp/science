@@ -1,0 +1,47 @@
+# sh verify/run_all.sh 016   (run 2026-11-28, x86_64, nice -n 10)
++ /tmp/tmp.5BnqUJ6Uf0/sn networks/median_27_101_14.txt partitions/median_27_101_14.part 27 median
+OK: sorts all 3.645600e+04 prefix-output vectors (n=27, size=101) time 0.0s
++ /tmp/tmp.5BnqUJ6Uf0/sn networks/median_29_116_14.txt partitions/median_29_116_14.part 29 median
+OK: sorts all 4.531000e+04 prefix-output vectors (n=29, size=116) time 0.0s
++ /tmp/tmp.5BnqUJ6Uf0/sn networks/median_31_127_14.txt partitions/median_31_127_14.part 31 median
+OK: sorts all 8.495200e+04 prefix-output vectors (n=31, size=127) time 0.0s
++ /tmp/tmp.5BnqUJ6Uf0/sn networks/median_49_257_19.txt partitions/median_49_257_19.part 49 median
+OK: sorts all 1.002547e+08 prefix-output vectors (n=49, size=257) time 0.0s
++ /tmp/tmp.5BnqUJ6Uf0/sn networks/median_51_268_19.txt partitions/median_51_268_19.part 51 median
+OK: sorts all 2.061774e+08 prefix-output vectors (n=51, size=268) time 0.1s
++ /tmp/tmp.5BnqUJ6Uf0/sn networks/median_53_287_19.txt partitions/median_53_287_19.part 53 median
+OK: sorts all 4.675484e+08 prefix-output vectors (n=53, size=287) time 0.1s
++ /tmp/tmp.5BnqUJ6Uf0/sn networks/median_55_299_19.txt partitions/median_55_299_19.part 55 median
+OK: sorts all 1.048254e+09 prefix-output vectors (n=55, size=299) time 0.3s
++ /tmp/tmp.5BnqUJ6Uf0/sn networks/median_57_311_19.txt partitions/median_57_311_19.part 57 median
+OK: sorts all 9.833796e+08 prefix-output vectors (n=57, size=311) time 0.4s
++ /tmp/tmp.5BnqUJ6Uf0/sn networks/median_59_322_19.txt partitions/median_59_322_19.part 59 median
+OK: sorts all 1.633581e+09 prefix-output vectors (n=59, size=322) time 0.6s
+n=27 size=101 depth=14
+components=1 product_patterns=566
+OK (0 bad of 566 patterns)
+n=29 size=116 depth=14
+components=1 product_patterns=591
+OK (0 bad of 591 patterns)
+n=31 size=127 depth=14
+components=1 product_patterns=735
+OK (0 bad of 735 patterns)
+n=49 size=257 depth=19
+components=1 product_patterns=2001
+OK (0 bad of 2001 patterns)
+n=51 size=268 depth=19
+components=1 product_patterns=2857
+OK (0 bad of 2857 patterns)
+failures: 0
+networks/median_27_101_14.txt comparators 101 depth 14 wires 27
+networks/median_29_116_14.txt comparators 116 depth 14 wires 29
+networks/median_31_127_14.txt comparators 127 depth 14 wires 31
+networks/median_49_257_19.txt comparators 257 depth 19 wires 49
+networks/median_51_268_19.txt comparators 268 depth 19 wires 51
+networks/median_53_287_19.txt comparators 287 depth 19 wires 53
+networks/median_55_299_19.txt comparators 299 depth 19 wires 55
+networks/median_57_311_19.txt comparators 311 depth 19 wires 57
+networks/median_59_322_19.txt comparators 322 depth 19 wires 59
+
+# Negative test (run separately): removing comparator #5, #60 or #100 from median_27_101_14 and median_59_322_19 makes sncheck print "FAIL: not a sorting network" (exit 1) in all 6 cases.
+# nwcheck on 53, 55, 57, 59 with default limit 3e8: "UNDECIDED: pattern set exceeded limit" (memory budget), not a failure.

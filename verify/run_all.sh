@@ -32,13 +32,13 @@ if want 004; then cd 004-complex-line-packings; run python3 checkers/coherence.p
 
 if want 005; then cd 005-biregular-cages; cc -O2 -o $TMP/bireg checkers/bireg.c
   while IFS='	' read -r r m g old new file rest; do case $r in r) continue;; esac
-    gzip -dc $file > $TMP/g.el; o=$($TMP/bireg $TMP/g.el $r $m $g); case "$o" in *"n=$new "*PASS*) ;; *) echo "!! $file $o"; FAIL=$((FAIL+1));; esac
+    gzip -dc $file > $TMP/g.el; o=$($TMP/bireg $TMP/g.el $r $m $g); case "$o" in *"n=$new "*PASS*) echo "OK $file $o";; *) echo "!! $file $o"; FAIL=$((FAIL+1));; esac
   done < claims.tsv; echo "005 done"; cd ..; fi
 
 if want 006; then cd 006-girth-extremal-graphs
   while IFS='	' read -r g n old src new file; do case $g in girth*) continue;; esac
     o=$(python3 checkers/check_independent.py $file); set -- $o
-    [ "$2" = "$n" ] && [ "$3" -ge "$new" ] && [ "$4" -ge "$g" ] || { echo "!! $file $o"; FAIL=$((FAIL+1)); }
+    [ "$2" = "$n" ] && [ "$3" -ge "$new" ] && [ "$4" -ge "$g" ] && echo "OK $o" || { echo "!! $file $o"; FAIL=$((FAIL+1)); }
   done < claims.tsv; echo "006 done"; cd ..; fi
 
 if want 007; then cd 007-edge-girth-regular-graphs; run python3 checkers/verify_records.py; cd ..; fi
@@ -56,14 +56,26 @@ if want 011; then cd 011-zarankiewicz; run python3 checkers/check_witness.py res
 
 if want 012; then cd 012-green-tao-numbers; run python3 checkers/check_witnesses.py; cd ..; fi
 
-if want 014; then cd 014-circle-packings-rectangle; run python3 verify.py crcvar_N*.txt; cd ..; fi
-if want 015; then run sh 015-harmonic-energy/run_verify.sh; fi
+# verify.py / run_verify.sh print a verdict per file and always exit 0, so grep the verdicts.
+if want 014; then cd 014-circle-packings-rectangle; o=$(python3 verify.py crcvar_N*.txt); echo "$o"
+  [ $(echo "$o" | grep -c ' valid ') -eq 4 ] && ! echo "$o" | grep -q INVALID || { echo "!! 014 check failed"; FAIL=$((FAIL+1)); }; cd ..; fi
+if want 015; then o=$(sh 015-harmonic-energy/run_verify.sh); echo "$o"
+  [ $(echo "$o" | grep -c -- '->  RECORD') -eq 4 ] || { echo "!! 015 check failed"; FAIL=$((FAIL+1)); }; fi
 
-if want 016; then cd 016-median-networks; cc -O2 -o $TMP/sn checkers/sncheck.c
-  for f in networks/*.txt; do run $TMP/sn $f - 0 median; done; cd ..; fi
+# sncheck needs a wire partition (partitions/*.part, made by checkers/plan.py; its soundness does not matter,
+# sncheck derives the prefix itself). nwcheck (independent code) decides n<=51 within its memory limit.
+if want 016; then cd 016-median-networks; cc -O2 -fopenmp -o $TMP/sn checkers/sncheck.c -lm; cc -O2 -o $TMP/nw checkers/nwcheck.c
+  for f in networks/*.txt; do b=$(basename $f .txt); n=$(echo $b | cut -d_ -f2)
+    run $TMP/sn $f partitions/$b.part $n median 2>/dev/null; done
+  for f in networks/median_27_101_14.txt networks/median_29_116_14.txt networks/median_31_127_14.txt networks/median_49_257_19.txt networks/median_51_268_19.txt; do
+    n=$(basename $f | cut -d_ -f2); o=$({ echo $n; cat $f; } | $TMP/nw -m $(( (n-1)/2 ))); echo "$o"
+    echo "$o" | grep -q '^OK' || { echo "!! nwcheck $f"; FAIL=$((FAIL+1)); }; done; cd ..; fi
 
+# check.py / check2.py print GOOD/BAD and always exit 0, so grep the verdict.
 if want 017; then cd 017-ramsey-book-graphs
-  run python3 checkers/check2.py witness/B4-B10_n27.txt B:4 B:10
-  run python3 checkers/check.py witness/B4-B10_n27.txt B:4 B:10; cd ..; fi
+  for spec in "B4-B10_n27.txt B:4 B:10" "K3_5-K2_3_n16.txt Kst:3,5 Kst:2,3" "K2_6-K1_6_n14.txt Kst:2,6 Kst:1,6" \
+              "K2_9-K2_5_n24.txt Kst:2,9 Kst:2,5" "K2_9-K2_6_n26.txt Kst:2,9 Kst:2,6" "K2_9-K2_7_n28.txt Kst:2,9 Kst:2,7"; do
+    set -- $spec; for c in check2.py check.py; do o=$(python3 checkers/$c witness/$1 $2 $3); echo "$c $*: $o"
+      echo "$o" | grep -q GOOD || { echo "!! $c $*"; FAIL=$((FAIL+1)); }; done; done; cd ..; fi
 
 rm -rf "$TMP"; echo "failures: $FAIL"; [ $FAIL -eq 0 ]

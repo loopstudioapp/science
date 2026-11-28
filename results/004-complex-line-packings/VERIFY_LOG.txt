@@ -1,0 +1,31 @@
+Verification log, family 004 (complex line packings). Run 2026-11-28 on a 4-core Linux container, Python 3 + mpmath.
+Command (from repository root): nice -n 10 sh verify/run_all.sh 004
+
++ python3 checkers/coherence.py claims.tsv
+6x48 coherence=0.462049526402379 claimed=0.4620495264 previous=0.4624655547 OK
+6x49 coherence=0.465679270309694 claimed=0.4656792703 previous=0.4658862139 OK
+4x42 coherence=0.624095639660924 claimed=0.6240956397 previous=0.6241372717 OK
+6x47 coherence=0.459008212990366 claimed=0.4590082130 previous=0.4590478477 OK
+6x39 coherence=0.422158113952867 claimed=0.4221581140 previous=0.4221713378 OK
+6x43 coherence=0.44060413037129 claimed=0.4406041304 previous=0.4406158559 OK
+5x34 coherence=0.496961828424998 claimed=0.4969618284 previous=0.4969730492 OK
+5x37 coherence=0.499543506028077 claimed=0.4995435060 previous=0.4995521631 OK
+6x46 coherence=0.45540758561855 claimed=0.4554075856 previous=0.4554104373 OK
+5x35 coherence=0.498509850949038 claimed=0.4985098509 previous=0.4985117841 OK
+5x36 coherence=0.499198904684787 claimed=0.4991989047 previous=0.4992008037 OK
+7x18 coherence=0.304117874286855 claimed=0.3041178743 previous=0.3041191702 OK
+5x33 coherence=0.490902743394759 claimed=0.4909027434 previous=0.4909037937 OK
+6x45 coherence=0.450349808502195 claimed=0.4503498085 previous=0.4503506341 OK
+7x31 coherence=0.348508968851582 claimed=0.3485089689 previous=0.3485093139 OK
+5x49 coherence=0.540083405661886 claimed=0.5400834057 previous=0.5400835911 OK
+4x49 coherence=0.646319327589645 claimed=0.6463193276 previous=0.6463195107 OK
+5x38 coherence=0.49998081582744 claimed=0.4999808158 previous=0.4999809988 OK
+7x26 coherence=0.333071807009613 claimed=0.3330718070 previous=0.3330718744 OK
+6x38 coherence=0.416750392158191 claimed=0.4167503922 previous=0.4167504374 OK
+4x44 coherence=0.630282611277008 claimed=0.6302826113 previous=0.6302826560 OK
+failures 0
+failures: 0
+
+real	0m0.950s
+user	0m0.917s
+sys	0m0.028s

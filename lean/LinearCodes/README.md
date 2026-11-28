@@ -1,13 +1,13 @@
-# Lean 4 verification of two GF(5) record codes
+# Lean 4 verification of four GF(5) record codes
 
 Machine-checked in Lean 4 + Mathlib:
 
 | File | Code | Source generator matrix |
 |---|---|---|
-| `Codes/Q5_33_8_19.lean` | [33,8,19] over `ZMod 5` | `codes/results/verified/q5_33_8_19_w2.txt` |
-| `Codes/Q5_46_9_27.lean` | [46,9,27] over `ZMod 5` | `codes/results/verified/q5_46_9_27_w3.txt` |
-| `Codes/Q5_80_9_52.lean` | [80,9,52] over `ZMod 5` | `codes/results/verified/q5_80_9_52_w3.txt` (built 2026-11-27, 12.5 min; same axioms pattern; generated with mklean.py) |
-| `Codes/Q5_43_9_25.lean` | [43,9,25] over `ZMod 5` | `codes/results/verified/q5_43_9_25_r2w3.txt` (built 2026-11-28, 16 min wall / 7 min CPU; same axioms pattern; mklean.py; log build_output_43_9_25.txt) |
+| `Codes/Q5_33_8_19.lean` | [33,8,19] over `ZMod 5` | `results/001-linear-codes/generators/q5_33_8_19_w2.txt` |
+| `Codes/Q5_46_9_27.lean` | [46,9,27] over `ZMod 5` | `results/001-linear-codes/generators/q5_46_9_27_w3.txt` |
+| `Codes/Q5_80_9_52.lean` | [80,9,52] over `ZMod 5` | `results/001-linear-codes/generators/q5_80_9_52_w3.txt` (built 2026-11-27, 12.5 min; same axioms pattern; generated with mklean.py) |
+| `Codes/Q5_43_9_25.lean` | [43,9,25] over `ZMod 5` | `results/001-linear-codes/generators/q5_43_9_25_r2w3.txt` (built 2026-11-28, 16 min wall / 7 min CPU; same axioms pattern; mklean.py; log build_output_43_9_25.txt) |
 
 The matrix `G` in each file is the `!![...]` literal copied verbatim from the source file
 (cross-checked entry by entry against the `.txt` files by a script).

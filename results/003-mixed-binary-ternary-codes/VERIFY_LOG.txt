@@ -1,0 +1,30 @@
+Verification log, family 003 (mixed binary/ternary codes). Run 2026-11-28 on a 4-core Linux container.
+
+1. Command (from repository root): nice -n 10 sh verify/run_all.sh 003
+
++ python3 checkers/verify_code.py codes/N_5_9_7__78.txt 2x5,3x9 7 78
+M=78 n=14 spec=2x5,3x9 min distance=7 distribution={7: 1092, 8: 528, 9: 504, 10: 456, 11: 264, 12: 87, 13: 72}
+OK
++ python3 checkers/verify_code.py codes/N_4_10_7__89.txt 2x4,3x10 7 89
+M=89 n=14 spec=2x4,3x10 min distance=7 distribution={7: 1190, 8: 684, 9: 864, 10: 580, 11: 324, 12: 194, 13: 80}
+OK
++ python3 checkers/verify_code.py codes/N_5_8_7__40.txt 2x5,3x8 7 40
+M=40 n=13 spec=2x5,3x8 min distance=7 distribution={7: 376, 8: 248, 9: 36, 10: 48, 11: 36, 12: 20, 13: 16}
+OK
+failures: 0
+
+real	0m0.074s
+user	0m0.050s
+sys	0m0.023s
+
+2. Second checker (C), from results/003-mixed-binary-ternary-codes:
+   cc -O2 -o check2 checkers/check2.c
+
++ ./check2 codes/N_5_9_7__78.txt 22222333333333
+M=78 n=14 mindist=7
++ ./check2 codes/N_4_10_7__89.txt 22223333333333
+M=89 n=14 mindist=7
++ ./check2 codes/N_5_8_7__40.txt 2222233333333
+M=40 n=13 mindist=7
+
+3. Lean certificates (lean/MixedCodes/*.lean): not rebuilt in this run (no Lean toolchain in this container). Their word lists were compared entry by entry with codes/*.txt: identical for all three files (78, 89, 40 words).

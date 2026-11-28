@@ -1,0 +1,7 @@
+# sh verify/run_all.sh 009   (run 2026-11-28T15:13Z)
++ python3 checkers/verify_k8_n80.py
+order 80 edges 40 arcs 80 diameter 8
++ python3 checkers/verify_bip_k8_n64.py
+order 64 edges 32 arcs 64 diameter 8 bipartite True
+failures: 0
+exit status: 0

@@ -1,0 +1,56 @@
+# sh verify/run_all.sh 012   (run 2026-11-28, x86_64, nice -n 10)
++ python3 checkers/check_witnesses.py
+OK   grt(2^7;3,4) >= 160                      n=159 wildcards=7/7      no DRAT log
+OK   grt(2^10;3,3) >= 71                      n=70 wildcards=10/10     DRAT s VERIFIED
+OK   grt(2^11;3,3) >= 73                      n=72 wildcards=11/11     no DRAT log
+OK   grt(2^22;4) >= 84                        n=83 wildcards=22/22     DRAT s VERIFIED
+OK   grt(2^23;4) >= 88                        n=87 wildcards=23/23     DRAT s VERIFIED
+OK   grt(2^24;4) >= 90                        n=89 wildcards=24/24     DRAT s VERIFIED
+OK   grt(2^25;4) >= 92                        n=91 wildcards=25/25     DRAT s VERIFIED
+OK   grt(2^26;4) >= 96                        n=95 wildcards=26/26     DRAT s VERIFIED
+OK   grt(2^27;4) >= 100                       n=99 wildcards=27/27     DRAT s VERIFIED
+OK   grt(2^28;4) >= 103                       n=102 wildcards=28/28    DRAT s VERIFIED
+OK   grt(2^29;4) >= 105                       n=104 wildcards=29/29    DRAT s VERIFIED
+OK   grt(2^30;4) >= 107                       n=106 wildcards=30/30    no DRAT log
+OK   grt(2^7;3,3) >= 60                       n=59 wildcards=7/7       DRAT s VERIFIED
+OK   grt(2^8;3,3) >= 62                       n=61 wildcards=8/8       DRAT s VERIFIED
+OK   grt(2^9;3,3) >= 67                       n=66 wildcards=9/9       DRAT s VERIFIED
+OK   transversal k=5 m=0: grt >= 10           n=9 deleted=0/0          DRAT s VERIFIED
+OK   transversal k=5 m=10: grt >= 107         n=106 deleted=10/10      DRAT s VERIFIED
+OK   transversal k=5 m=11: grt >= 112         n=111 deleted=11/11      DRAT s VERIFIED
+OK   transversal k=5 m=12: grt >= 121         n=120 deleted=12/12      DRAT s VERIFIED
+OK   transversal k=5 m=13: grt >= 123         n=122 deleted=13/13      DRAT s VERIFIED
+OK   transversal k=5 m=14: grt >= 142         n=141 deleted=14/14      DRAT s VERIFIED
+OK   transversal k=5 m=15: grt >= 143         n=142 deleted=15/15      DRAT s VERIFIED
+OK   transversal k=5 m=16: grt >= 149         n=148 deleted=16/16      DRAT s VERIFIED
+OK   transversal k=5 m=17: grt >= 150         n=149 deleted=17/17      DRAT s VERIFIED
+OK   transversal k=5 m=18: grt >= 154         n=153 deleted=18/18      DRAT s VERIFIED
+OK   transversal k=5 m=19: grt >= 166         n=165 deleted=19/19      DRAT s VERIFIED
+OK   transversal k=5 m=1: grt >= 31           n=30 deleted=1/1         DRAT s VERIFIED
+OK   transversal k=5 m=20: grt >= 168         n=167 deleted=20/20      DRAT s VERIFIED
+OK   transversal k=5 m=21: grt >= 181         n=180 deleted=21/21      DRAT s VERIFIED
+OK   transversal k=5 m=22: grt >= 190         n=189 deleted=22/22      DRAT s VERIFIED
+OK   transversal k=5 m=23: grt >= 191         n=190 deleted=23/23      DRAT s VERIFIED
+OK   transversal k=5 m=24: grt >= 203         n=202 deleted=24/24      DRAT s VERIFIED
+OK   transversal k=5 m=25: grt >= 220         n=219 deleted=25/25      DRAT s VERIFIED
+OK   transversal k=5 m=26: grt >= 222         n=221 deleted=26/26      DRAT s VERIFIED
+OK   transversal k=5 m=27: grt >= 228         n=227 deleted=27/27      DRAT s VERIFIED
+OK   transversal k=5 m=28: grt >= 250         n=249 deleted=28/28      no DRAT log
+OK   transversal k=5 m=29: grt >= 255         n=254 deleted=29/29      no DRAT log
+OK   transversal k=5 m=2: grt >= 32           n=31 deleted=2/2         DRAT s VERIFIED
+OK   transversal k=5 m=30: grt >= 256         n=255 deleted=30/30      no DRAT log
+OK   transversal k=5 m=3: grt >= 49           n=48 deleted=3/3         DRAT s VERIFIED
+OK   transversal k=5 m=4: grt >= 58           n=57 deleted=4/4         DRAT s VERIFIED
+OK   transversal k=5 m=5: grt >= 61           n=60 deleted=5/5         DRAT s VERIFIED
+OK   transversal k=5 m=6: grt >= 62           n=61 deleted=6/6         DRAT s VERIFIED
+OK   transversal k=5 m=7: grt >= 78           n=77 deleted=7/7         DRAT s VERIFIED
+OK   transversal k=5 m=8: grt >= 87           n=86 deleted=8/8         DRAT s VERIFIED
+OK   transversal k=5 m=9: grt >= 98           n=97 deleted=9/9         DRAT s VERIFIED
+INFO results/transv_k5_certcomp/summary.json: k=5 58/58 jumps recorded pass (component DRAT log summary, not re-checked here), all_pass=True
+INFO results/transv_k6_certcomp/summary.json: k=6 37/37 jumps recorded pass (component DRAT log summary, not re-checked here), all_pass=True
+INFO results/transv_k7_certcomp/summary.json: k=7 55/55 jumps recorded pass (component DRAT log summary, not re-checked here), all_pass=True
+INFO results/transv_k8_certcomp/summary.json: k=8 52/52 jumps recorded pass (component DRAT log summary, not re-checked here), all_pass=True
+OK   runs/transv_k3.txt: 88/88 transversals valid (upper bounds on tau_3(n); lower bounds only for grt)
+OK   runs/transv_k4.txt: 164/164 transversals valid (upper bounds on tau_4(n); lower bounds only for grt)
+298 witnesses checked, 0 failures
+failures: 0

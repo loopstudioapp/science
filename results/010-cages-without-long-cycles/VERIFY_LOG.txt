@@ -1,0 +1,7 @@
+# sh verify/run_all.sh 010   (run 2026-11-28T15:13Z)
++ python3 checkers/check_nog1.py graphs/k4_g9_nog10_n708.el 4 9
+graphs/k4_g9_nog10_n708.el: n=708 m=1416 4-regular=True girth=9 CDC girth > 10 -> PASS
++ python3 checkers/check_nog1.py graphs/k3_g17_nog18_n5282.el 3 17
+graphs/k3_g17_nog18_n5282.el: n=5282 m=7923 3-regular=True girth=17 CDC girth > 18 -> PASS
+failures: 0
+exit status: 0

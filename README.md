@@ -1,5 +1,7 @@
 # Readme
 
+[![DOI](https://zenodo.org/badge/github/1475695293.svg)](https://doi.org/10.5281/zenodo.24630884)
+
 This repository contains new records and exact values in combinatorics, coding theory and discrete geometry, together with the witnesses, certificates and independent checkers needed to verify them. The results were obtained by Loop on 27–28 November 2026 using large computer searches.
 
 Each result improves an entry in a public table or a published paper, which is named in its folder. Every claimed object is included in full, including codes, graphs, colourings, point sets and networks, so anyone can check a claim without trusting our search code.
@@ -56,6 +58,8 @@ The search code that produced each result is included where it is small (`constr
 
 We will preserve the release history. Corrections and revisions will be released as new versions, with earlier versions remaining accessible. Each GitHub release is archived on Zenodo with a DOI.
 
+Zenodo archive: concept DOI [10.5281/zenodo.24630884](https://doi.org/10.5281/zenodo.24630884) (all versions, resolves to the latest). Version 1.0: [10.5281/zenodo.24630885](https://doi.org/10.5281/zenodo.24630885).
+
 To cite the collection, use [CITATION.cff](CITATION.cff) (GitHub's "Cite this repository" button) or:
 
 ```bibtex
@@ -64,6 +68,7 @@ To cite the collection, use [CITATION.cff](CITATION.cff) (GitHub's "Cite this re
   title        = {New records in combinatorics and discrete geometry (November 2026)},
   year         = {2026},
   publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.24630884},
   howpublished = {\url{https://github.com/loopstudioapp/science}}
 }
 ```

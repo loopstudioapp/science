@@ -1,0 +1,6 @@
+# sh verify/run_all.sh 014   (run 2026-11-28, x86_64, nice -n 10)
+crcvar_N393.txt N= 393 valid density 0.878083381626972 record 0.877454666747 gain 6.287e-4
+crcvar_N411.txt N= 411 valid density 0.879525338066021 record 0.879345528105 gain 1.798e-4
+crcvar_N421.txt N= 421 valid density 0.879529624559674 record 0.879521458213 gain 8.166e-6
+crcvar_N453.txt N= 453 valid density 0.880086875582465 record 0.879919886579 gain 1.670e-4
+failures: 0
