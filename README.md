@@ -33,7 +33,7 @@ In our view, this collection is best understood as raw research data, not a poli
 | 009 | [(1,1,k)-mixed graphs, k=8](results/009-mixed-graphs/) | Dalfó et al., DAM 2024; ADAM 2025 | 2 records | general: 72 → **80**; bipartite: 54 → **64** | standalone checkers |
 | 010 | [Regular graphs of girth g with no (g+1)-cycles](results/010-cages-without-long-cycles/) | arXiv:2511.07247; Eze–Jajcay–Jooken 2025 | 2 upper bounds | (4,9): 972 → **708** | regularity, girth, no (g+1)-cycle |
 | 011 | [Zarankiewicz z(m,n;2,3)](results/011-zarankiewicz/) | Guy's table (blank cells); OEIS A006613/A006617/A006623 | 10 exact values | z(12,12;2,3) = **60** | witness check + DRAT-checked UNSAT cases |
-| 012 | [Green–Tao numbers](results/012-green-tao-numbers/) | Kullmann, arXiv:1004.0653 | 4 exact core values, 1 new lower bound, 148 transversal values | grt(2⁷;3,3): ≥60 → **= 60**; grt(2¹⁰;3,3): ≥71 → **= 71** | witness check + drat-trim |
+| 012 | [Green–Tao numbers](results/012-green-tao-numbers/) | Kullmann, arXiv:1004.0653 | 5 exact core values, 1 new lower bound, 151 transversal values | grt(2⁷;3,3): ≥60 → **= 60**; grt(2⁵;3,4): ≥142 → **= 142** | witness check + drat-trim |
 | 013 | [OEIS sequences](results/013-oeis/) | OEIS | ~120 sequences extended or proved, 4 suspected data errors | A071900, A071307: conjectures proved | 2 independent methods per term (unless noted) |
 | 014 | [Circles in a rectangle, variable aspect ratio](results/014-circle-packings-rectangle/) | Packomania crc_var (Specht) | 4 densities | N=393: 0.877455 → **0.878083** | exact integer arithmetic |
 | 015 | [Harmonic energy on spheres](results/015-harmonic-energy/) | Cohn's harmonic-energy table | 4 energies | (n,N)=(13,48): 38.7317 → **38.5500** | interval arithmetic on exact rational points |
@@ -42,8 +42,8 @@ In our view, this collection is best understood as raw research data, not a poli
 
 ### Unconfirmed items (not claimed as results)
 
-- **Green–Tao grt(2¹¹;3,3) = 73** and **grt(2⁵;3,4) = 142**: the solver reported these values, but the DRAT proof checks did not finish. For 73, the saved witness proves only the lower bound ≥ 73.
-- **Green–Tao transversal terms for k = 3 and for k = 4, m ≥ 30**: exact by MaxSAT, not certified.
+- **Green–Tao grt(2¹¹;3,3) = 73** and **grt(2¹²;3,3) = 82**: the solver reported these values, but there is no checked DRAT proof. For 73, the saved witness proves only the lower bound ≥ 73. (grt(2⁵;3,4) = 142 was certified in v1.2.)
+- **Green–Tao transversal terms for k = 3 and for k = 4, m ≥ 33**: exact by MaxSAT, not certified.
 - **OEIS entries marked "one method"** in [013](results/013-oeis/) have not been cross-checked.
 
 The following were left out of this release on purpose: the non-existence of a K₁₆ decomposition into graph n6 (only one search was run), partial work on Erdős problems, and any result we later found had been claimed by someone else first.

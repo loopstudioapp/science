@@ -36,7 +36,7 @@
 
 ## Ramsey theory and arithmetic combinatorics
 
-**012. Green–Tao numbers.** Four exact wildcard values, grt(2^m;3,3) = 60, 62, 67, 71 for m = 7–10, previously known only as lower bounds. Also the new lower bound grt(2⁷;3,4) ≥ 160, and 148 certified new transversal values for k = 4–8. Two further values, 73 and 142, are unconfirmed. → [results/012-green-tao-numbers](results/012-green-tao-numbers/)
+**012. Green–Tao numbers.** Five exact wildcard values, previously known only as lower bounds: grt(2^m;3,3) = 60, 62, 67, 71 for m = 7–10, and grt(2⁵;3,4) = 142. Also the new lower bound grt(2⁷;3,4) ≥ 160, and 151 certified new transversal values for k = 4–8. Two further values, 73 and 82, are unconfirmed. → [results/012-green-tao-numbers](results/012-green-tao-numbers/)
 
 **017. Book-graph Ramsey numbers.** R(B₄,B₁₀) ≥ 28, filling a blank cell of Radziszowski's survey. Also independent confirmations of five unpublished values listed in that survey. → [results/017-ramsey-book-graphs](results/017-ramsey-book-graphs/)
 

@@ -8,7 +8,7 @@ authors:
 repository-code: "https://github.com/loopstudioapp/science"
 url: "https://github.com/loopstudioapp/science"
 license: CC-BY-4.0
-version: "1.1.0"
+version: "1.2.0"
 doi: "10.5281/zenodo.24630884"
 identifiers:
   - type: doi
