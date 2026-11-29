@@ -58,7 +58,7 @@ The search code that produced each result is included where it is small (`constr
 
 We will preserve the release history. Corrections and revisions will be released as new versions, with earlier versions remaining accessible. Each GitHub release is archived on Zenodo with a DOI.
 
-Zenodo archive: concept DOI [10.5281/zenodo.24630884](https://doi.org/10.5281/zenodo.24630884) (all versions, resolves to the latest). Version 1.0: [10.5281/zenodo.24630885](https://doi.org/10.5281/zenodo.24630885).
+Zenodo archive: concept DOI [10.5281/zenodo.24630884](https://doi.org/10.5281/zenodo.24630884) (all versions, resolves to the latest). Version 1.2: [10.5281/zenodo.24641243](https://doi.org/10.5281/zenodo.24641243). Version 1.0: [10.5281/zenodo.24630885](https://doi.org/10.5281/zenodo.24630885).
 
 To cite the collection, use [CITATION.cff](CITATION.cff) (GitHub's "Cite this repository" button) or:
 
